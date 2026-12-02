@@ -1,7 +1,8 @@
 /* Jarvis · AI asistent na web (3.120): <script src="https://jarvis.apoliak.sk/asistent.js" data-id="w_…" async></script>
    A chat bubble for the firm's own web: the visitor's question goes over the Jarvis Brána to the firm's Jarvis, its AI answers
    from what the owner gave it; with the firm's PC off, a contact form. Its look lives in a shadow root – the web's styles do
-   not reach it. Every text goes in as text. */
+   not reach it. Every text goes in as text. Until the visitor sends a question, nothing is read from or written to their
+   browser's storage (§ 109 ods. 8 zák. 452/2021 – the web of the firm may not need any consent for the bubble). */
 (() => {
   'use strict';
   const script = document.currentScript, id = script?.dataset?.id || '';
@@ -26,7 +27,16 @@
     return [el('a', { href: url, target: '_blank', rel: 'noopener noreferrer nofollow' }, url), part.slice(url.length)].filter(Boolean);
   });
   const post = (path, body) => fetch(`${API}/v1/verejne/asistent/${id}${path}`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body) }).then(async r => { const j = await r.json().catch(() => ({})); if (!r.ok) throw new Error(j.error || 'fail'); return j; });
-  const conv = (() => { try { return sessionStorage.getItem('jarvis-asistent-conv') || (sessionStorage.setItem('jarvis-asistent-conv', 'c' + Math.random().toString(36).slice(2, 12)), sessionStorage.getItem('jarvis-asistent-conv')); } catch { return 'c' + Math.random().toString(36).slice(2, 12); } })();
+  // the id of the conversation: made and kept for this tab (sessionStorage – the next page of the same web goes on with the
+  // same conversation) only when the visitor sends the first question, never on loading the page (§ 109 ods. 8 zák. 452/2021);
+  // the contact form does not send it
+  let conv = '';
+  const convId = () => {
+    if (conv) return conv;
+    const fresh = 'c' + Math.random().toString(36).slice(2, 12);
+    try { conv = sessionStorage.getItem('jarvis-asistent-conv') || ''; if (!conv) { conv = fresh; sessionStorage.setItem('jarvis-asistent-conv', conv); } } catch { conv = conv || fresh; }
+    return conv;
+  };
 
   fetch(`${API}/v1/verejne/asistent/${id}`).then(r => r.ok ? r.json() : null).then(cfg => { if (cfg) mount(cfg); }).catch(() => {});
 
@@ -74,7 +84,7 @@
       e.preventDefault(); const text = input.value.trim(); if (!text) return;
       input.value = ''; say(text, 'me'); sendBtn.disabled = true; const waiting = say(t.wait, 'bot', 'wait');
       try {
-        let out = await post('/otazka', { text, conv, history: history.slice(-6), lang, page: location.href });
+        let out = await post('/otazka', { text, conv: convId(), history: history.slice(-6), lang, page: location.href });
         for (let i = 0; out.pending && i < 24; i++) { await new Promise(r => setTimeout(r, 2500)); out = await fetch(`${API}/v1/verejne/asistent/${id}/odpoved?q=${encodeURIComponent(out.id)}`).then(r => r.json()); }
         waiting.remove();
         if (out.answer) { say(out.answer); history.push({ role: 'user', text }, { role: 'assistant', text: out.answer }); }
