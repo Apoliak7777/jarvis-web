@@ -67,7 +67,7 @@ window.JARVIS_DATA = {
   ],
   instalaciaObsahuje: [
     'A Jarvis telepítése az Ön számítógépére – távolról, Senec (Szenc) és Bratislava (Pozsony) környékén személyesen is',
-    'Az AI-fiókjai (ChatGPT, Claude, Gemini) vagy ingyenes AI-szolgáltatások csatlakoztatása',
+    'Az AI-hoz tartozó API-kulcsainak csatlakoztatása (például Claude, ChatGPT vagy Gemini)',
     'Levelezés (az összes postafiókja), naptár és WhatsApp csatlakoztatása',
     'Beállítás az Ön munkájához: menü, cégek, árak, aláírás és a válaszok stílusa',
     'Névjegyek importálása egy forrásból (Excel, Outlook vagy telefon)',
@@ -262,7 +262,7 @@ window.JARVIS_DATA = {
 
   /* Hlavné časti Jarvisa (stránka Funkcie a úvod). */
   casti: [
-    { id: 'ai', nazov: 'AI-csevegés az összes AI-jával', text: 'ChatGPT, Claude és Gemini az Ön előfizetésével, egyetlen ablakban, mellettük ingyenes AI-szolgáltatások és offline modell. A Jarvis maga választja ki a modellt és a válasz mélységét; ha az egyik fiók eléri a korlátját, folytatja a következő. Akár 6 feladat egyszerre, különböző csevegésekben.' },
+    { id: 'ai', nazov: 'AI-csevegés az összes AI-jával', text: 'ChatGPT, Claude és Gemini az Ön API-kulcsával, egyetlen ablakban, mellettük offline modell. A Jarvis maga választja ki a modellt és a válasz mélységét. Akár 6 feladat egyszerre, különböző csevegésekben.' },
     { id: 'agent', nazov: 'Elvégzi a munkát a számítógépen', text: 'PDF-, Word- és Excel-fájlokat olvas és készít, dokumentumokat fűz össze és tölt ki, a böngészőben az Ön bejelentkezéseivel dolgozik, és kezeli a programok ablakait. Küldés, fizetés, vásárlás vagy törlés előtt mindig rákérdez. Jelszót soha nem ír be.' },
     { id: 'posta', nazov: 'Posta teljes hozzáféréssel', text: 'A Gmail és a céges postafiókok egy helyen. Elég azt mondania: „nézd meg a leveleimet”, és kap egy összefoglalót hivatkozásokkal, egy üzenethez pedig válaszjavaslatot, amelyet két kattintással elküldhet. A lényegtelen és a kézbesíthetetlen leveleket egyetlen gombbal kitakaríthatja.' },
     { id: 'obchodnik', nazov: 'Kereskedő', text: '15 percenként átnézi a céges postafiókokat, az érdeklődőket felveszi az Ügyfelek közé, az Ön stílusában előkészíti a választ, és emlékeztet a válasz nélkül maradt ajánlatra és a ki nem fizetett munkára is. Magától semmi nem megy ki.' },
@@ -384,8 +384,8 @@ window.JARVIS_DATA = {
   otazky: [
     ['Kipróbálhatom előbb a Jarvist?', 'Igen. A Jarvist ingyen letölti, és 7 napig a fizetős bővítmények kivételével teljes egészében használja – licenckulcs, kártya és kötelezettség nélkül. Ha csomagot választ, a licenckulcsot ugyanabba a Jarvisba írja be, és folytatja. Ha nem választ csomagot, a Jarvis 7 nap után zárolódik, nem fizet semmit, és az adatai a számítógépén maradnak. Ezután minden fizetős bővítményt egyszer még 7 napig teljes egészében kipróbálhat közvetlenül a Jarvisban.'],
     ['Milyen számítógépen fut a Jarvis?', 'Windows 10 vagy 11 rendszeren (64 bites). Legalább 16 GB RAM-ot ajánlunk. Saját offline AI-modellhez 12 GB memóriás NVIDIA videokártya vagy 32 GB RAM megfelelő – a megrendelés előtt szívesen megnézem a számítógépét.'],
-    ['Szükségem van ChatGPT- vagy Claude-előfizetésre?', 'Nem. A Jarvis ingyenes AI-szolgáltatásokkal (például Google AI Studio vagy Groq) és offline modellel is működik. Előfizetéssel (ChatGPT Plus, Claude Pro, Gemini) kapja a legjobb válaszokat. Az előfizetést közvetlenül a szolgáltatónak fizeti – felár nélkül, a Jarvis csak az Ön fiókjait használja.'],
-    ['Pontosan mit kapok a telepítésért?', 'A munkájához telepített és beállított Jarvist: csatlakoztatott AI-fiókokat, levelezést, naptárt és WhatsAppot, beállított cégeket, árakat és válaszstílust, a névjegyek importálását, 60 perc betanítást és 14 nap elsőbbségi segítséget. A telepítés igény szerinti, és egyszer kell fizetni – most 149 € helyett 99 €. A Jarvist ingyen le is töltheti és telepítheti saját maga.'],
+    ['Szükségem van ChatGPT- vagy Claude-előfizetésre?', 'Nem. A Jarvis az Ön saját API-kulcsát használja (Claude, ChatGPT, Gemini és más szolgáltatások), amelyet közvetlenül a szolgáltatónak fizet a használat szerint, az én felárom nélkül. Kulcs nélkül is működik, a számítógépen futó offline modellel. Hogy a Jarvisban használható-e ChatGPT Plus-, Claude Pro- vagy Gemini-előfizetés is, azt a szolgáltató feltételei határozzák meg, ezért ezt nem ígérem.'],
+    ['Pontosan mit kapok a telepítésért?', 'A munkájához telepített és beállított Jarvist: csatlakoztatott AI-fiókokat, levelezést, naptárt és WhatsAppot, beállított cégeket, árakat és válaszstílust, a névjegyek importálását, 60 perc betanítást és 14 nap elsőbbségi segítséget. A telepítés igény szerinti, és egyszer kell fizetni – 99 €. A Jarvist ingyen le is töltheti és telepítheti saját maga.'],
     ['Miért kell havonta fizetni?', 'A havi csomag a Jarvis használati licence és a róla való gondoskodás: folyamatos frissítések és új funkciók, javítások, ellenőrzés minden új verzió után, valamint a csomagnak megfelelő támogatás. Éves fizetéssel 12 hónapot fizet 10 hónap áráért.'],
     ['Mi történik, ha nem fizetek tovább?', 'A licenc a kifizetett időszak utolsó napjáig érvényes. Utána 14 napja van a megújításra, mielőtt a Jarvis zárolódik. Az adatai az Ön számítógépén maradnak, és bármikor kiexportálhatja őket.'],
     ['Hol vannak az adataim, és ki látja őket?', 'Minden az Ön számítógépén van. A jelszavakat a Windows titkosítja, és az AI soha nem kapja meg őket. A szöveg, amelyet beír, csak az Ön által választott AI-szolgáltatásnak megy el – offline modell esetén sehová sem kerül ki. Én eladóként nem férek hozzá az adataihoz; távsegítségnél is csak a kapcsolat idejére, amelyet Ön maga engedélyez, és bármikor megszakíthat.'],

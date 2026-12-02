@@ -67,7 +67,7 @@ window.JARVIS_DATA = {
   ],
   instalaciaObsahuje: [
     'Inštalácia Jarvisa na váš počítač – vzdialene, v okolí Senca a Bratislavy aj osobne',
-    'Pripojenie vašich AI účtov (ChatGPT, Claude, Gemini) alebo bezplatných AI služieb',
+    'Pripojenie vašich API kľúčov k AI (napríklad Claude, ChatGPT alebo Gemini)',
     'Pripojenie pošty – všetky vaše schránky, kalendára a WhatsAppu',
     'Nastavenie podľa vašej práce: menu, firmy, ceny, podpis a štýl odpovedí',
     'Import kontaktov z jedného zdroja (Excel, Outlook alebo telefón)',
@@ -262,7 +262,7 @@ window.JARVIS_DATA = {
 
   /* Hlavné časti Jarvisa (stránka Funkcie a úvod). */
   casti: [
-    { id: 'ai', nazov: 'AI chat so všetkými vašimi AI', text: 'ChatGPT, Claude aj Gemini cez vaše predplatné v jednom okne, k tomu bezplatné AI služby a offline model. Jarvis sám vyberie model a hĺbku odpovede, keď jednému účtu dôjde limit, pokračuje ďalší. Až 6 úloh naraz v rôznych chatoch.' },
+    { id: 'ai', nazov: 'AI chat so všetkými vašimi AI', text: 'ChatGPT, Claude aj Gemini cez váš API kľúč v jednom okne, k tomu offline model. Jarvis sám vyberie model a hĺbku odpovede. Až 6 úloh naraz v rôznych chatoch.' },
     { id: 'agent', nazov: 'Robí prácu na počítači', text: 'Číta a vytvára PDF, Word a Excel, spája a vypĺňa dokumenty, pracuje v prehliadači s vašimi prihláseniami a ovláda okná programov. Pred odoslaním, platbou, nákupom alebo zmazaním sa vždy spýta. Heslá nikdy nepíše.' },
     { id: 'posta', nazov: 'Pošta s plným prístupom', text: 'Gmail aj firemné schránky na jednom mieste. „Pozri mi maily“ a máte zhrnutie s odkazmi, pri správe návrh odpovede, ktorý odošlete dvoma klikmi. Nepodstatné a nedoručiteľné maily upratanie jedným tlačidlom.' },
     { id: 'obchodnik', nazov: 'Obchodník', text: 'Každých 15 minút prečíta firemné schránky, záujemcov zapíše do Klientov, pripraví odpoveď vo vašom štýle a pripomenie ponuku bez odpovede aj nezaplatenú prácu. Nič neodíde samo.' },
@@ -384,8 +384,8 @@ window.JARVIS_DATA = {
   otazky: [
     ['Môžem si Jarvisa najprv vyskúšať?', 'Áno. Jarvisa si stiahnete zadarmo a 7 dní používate celého okrem platených rozšírení – bez licenčného kľúča, bez karty a bez záväzku. Keď si vyberiete plán, licenčný kľúč vložíte do toho istého Jarvisa a pokračujete ďalej. Keď si plán nevyberiete, Jarvis sa po 7 dňoch uzamkne, nič neplatíte a vaše dáta ostanú v počítači. Každé platené rozšírenie si potom ešte raz vyskúšate 7 dní naplno priamo v Jarvisovi.'],
     ['Na akom počítači Jarvis beží?', 'Na Windows 10 alebo 11 (64-bit). Odporúčame aspoň 16 GB RAM. Pre vlastný offline AI model je vhodná grafika NVIDIA s 12 GB pamäte alebo 32 GB RAM – pred objednávkou vám počítač rád skontrolujem.'],
-    ['Musím mať predplatné ChatGPT alebo Claude?', 'Nie. Jarvis funguje aj s bezplatnými AI službami (napríklad Google AI Studio alebo Groq) a s offline modelom. S predplatným (ChatGPT Plus, Claude Pro, Gemini) dostanete najlepšie odpovede. Predplatné platíte priamo poskytovateľovi – bez prirážky, Jarvis len použije vaše účty.'],
-    ['Čo presne dostanem za inštaláciu?', 'Jarvisa nainštalovaného a nastaveného na vašu prácu: pripojené AI účty, poštu, kalendár a WhatsApp, nastavené firmy, ceny a štýl odpovedí, import kontaktov, 60 minút zaškolenia a 14 dní prednostnej pomoci. Inštalácia je na želanie a platí sa raz – teraz 99 € namiesto 149 €. Stiahnuť a nainštalovať si Jarvisa viete aj sami zadarmo.'],
+    ['Musím mať predplatné ChatGPT alebo Claude?', 'Nie. Jarvis použije váš vlastný API kľúč (Claude, ChatGPT, Gemini a ďalšie služby), ktorý platíte priamo poskytovateľovi podľa použitia, bez mojej prirážky. Ide aj bez kľúča, s offline modelom priamo v počítači. Či sa dá v Jarvisovi použiť aj predplatné ChatGPT Plus, Claude Pro alebo Gemini, určujú podmienky ich poskytovateľa, preto ho nesľubujem.'],
+    ['Čo presne dostanem za inštaláciu?', 'Jarvisa nainštalovaného a nastaveného na vašu prácu: pripojené AI účty, poštu, kalendár a WhatsApp, nastavené firmy, ceny a štýl odpovedí, import kontaktov, 60 minút zaškolenia a 14 dní prednostnej pomoci. Inštalácia je na želanie a platí sa raz – 99 €. Stiahnuť a nainštalovať si Jarvisa viete aj sami zadarmo.'],
     ['Prečo sa platí mesačne?', 'Mesačný plán je licencia na používanie Jarvisa a starostlivosť oň: priebežné aktualizácie a nové funkcie, opravy, kontrola po každej novej verzii a podpora podľa plánu. Ročne zaplatíte 12 mesiacov za cenu 10.'],
     ['Čo keď prestanem platiť?', 'Licencia platí do posledného zaplateného dňa. Potom máte 14 dní na obnovenie, kým sa Jarvis uzamkne. Vaše dáta ostávajú vo vašom počítači a môžete si ich kedykoľvek vyexportovať.'],
     ['Kde sú moje dáta a kto ich vidí?', 'Všetko je vo vašom počítači. Heslá šifruje Windows a AI ich nikdy nedostane. Text, ktorý napíšete, ide iba AI službe, ktorú zvolíte – pri offline modeli neodchádza nikam. Ja ako predajca k vašim dátam prístup nemám; pri vzdialenej pomoci len počas pripojenia, ktoré sami povolíte a kedykoľvek ukončíte.'],

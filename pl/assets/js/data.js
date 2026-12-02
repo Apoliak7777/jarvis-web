@@ -67,7 +67,7 @@ window.JARVIS_DATA = {
   ],
   instalaciaObsahuje: [
     'Instalacja Jarvisa na Państwa komputerze – zdalnie, a w okolicach Senca i Bratysławy także osobiście',
-    'Podłączenie Państwa kont AI (ChatGPT, Claude, Gemini) lub bezpłatnych usług AI',
+    'Podłączenie Państwa kluczy API do AI (na przykład Claude, ChatGPT lub Gemini)',
     'Podłączenie poczty (wszystkich Państwa skrzynek), kalendarza i komunikatora WhatsApp',
     'Konfiguracja pod Państwa pracę: menu, firmy, ceny, podpis i styl odpowiedzi',
     'Import kontaktów z jednego źródła (Excel, Outlook lub telefon)',
@@ -262,7 +262,7 @@ window.JARVIS_DATA = {
 
   /* Hlavné časti Jarvisa (stránka Funkcie a úvod). */
   casti: [
-    { id: 'ai', nazov: 'Czat ze wszystkimi Państwa AI', text: 'ChatGPT, Claude i Gemini w jednym oknie – w ramach Państwa subskrypcji, a do tego bezpłatne usługi AI i model offline. Jarvis sam wybiera model i głębokość odpowiedzi, a gdy jednemu kontu skończy się limit, kontynuuje na kolejnym. Do 6 zadań naraz w różnych czatach.' },
+    { id: 'ai', nazov: 'Czat ze wszystkimi Państwa AI', text: 'ChatGPT, Claude i Gemini w jednym oknie – przez Państwa klucz API, a do tego model offline. Jarvis sam wybiera model i głębokość odpowiedzi. Do 6 zadań naraz w różnych czatach.' },
     { id: 'agent', nazov: 'Wykonuje pracę na komputerze', text: 'Czyta i tworzy pliki PDF, Word i Excel, łączy i wypełnia dokumenty, pracuje w przeglądarce na Państwa zalogowanych kontach i steruje oknami programów. Przed wysłaniem, płatnością, zakupem lub usunięciem zawsze najpierw pyta. Haseł nigdy nie wpisuje.' },
     { id: 'posta', nazov: 'Poczta z pełnym dostępem', text: 'Gmail i firmowe skrzynki w jednym miejscu. Wystarczy powiedzieć „Sprawdź moje maile” – i mają Państwo podsumowanie z linkami, a przy każdej wiadomości propozycję odpowiedzi, którą wysyłają Państwo dwoma kliknięciami. Nieistotne i niedoręczone maile sprzątają Państwo jednym przyciskiem.' },
     { id: 'obchodnik', nazov: 'Handlowiec', text: 'Co 15 minut przegląda firmowe skrzynki, wpisuje potencjalnych klientów do modułu Klienci, przygotowuje odpowiedź w Państwa stylu i przypomina o ofertach bez odpowiedzi oraz o niezapłaconej pracy. Nic nie zostaje wysłane samo.' },
@@ -384,8 +384,8 @@ window.JARVIS_DATA = {
   otazky: [
     ['Czy mogę najpierw wypróbować Jarvisa?', 'Tak. Jarvisa pobiera się za darmo i przez 7 dni używa całego poza płatnymi rozszerzeniami – bez klucza licencyjnego, bez karty i bez zobowiązań. Po wybraniu planu klucz licencyjny wpisuje się w tym samym Jarvisie i działa się dalej. Jeśli plan nie zostanie wybrany, Jarvis po 7 dniach się zablokuje, nic się nie płaci, a dane zostają w komputerze. Każde płatne rozszerzenie można potem jeszcze raz wypróbować przez 7 dni w pełni bezpośrednio w Jarvisie.'],
     ['Na jakim komputerze działa Jarvis?', 'Na systemie Windows 10 lub 11 (64-bit). Zalecam co najmniej 16 GB RAM. Dla własnego modelu AI offline odpowiednia jest karta graficzna NVIDIA z 12 GB pamięci lub 32 GB RAM – przed zamówieniem chętnie sprawdzę Państwa komputer.'],
-    ['Czy muszę mieć subskrypcję ChatGPT lub Claude?', 'Nie. Jarvis działa także z bezpłatnymi usługami AI (na przykład Google AI Studio lub Groq) oraz z modelem offline. Z subskrypcją (ChatGPT Plus, Claude Pro, Gemini) otrzymują Państwo najlepsze odpowiedzi. Subskrypcję opłacają Państwo bezpośrednio dostawcy – bez marży, Jarvis tylko korzysta z Państwa kont.'],
-    ['Co dokładnie otrzymam za instalację?', 'Jarvisa zainstalowanego i skonfigurowanego do Państwa pracy: podłączone konta AI, pocztę, kalendarz i WhatsApp, skonfigurowane firmy, ceny i styl odpowiedzi, import kontaktów, 60 minut szkolenia i 14 dni priorytetowej pomocy. Instalacja jest na życzenie i płatna jednorazowo – teraz 99 € zamiast 149 €. Pobrać i zainstalować Jarvisa mogą Państwo także sami za darmo.'],
+    ['Czy muszę mieć subskrypcję ChatGPT lub Claude?', 'Nie. Jarvis korzysta z Państwa własnego klucza API (Claude, ChatGPT, Gemini i inne usługi), za który płacą Państwo bezpośrednio dostawcy za faktyczne użycie, bez mojej marży. Działa też bez klucza, z modelem offline bezpośrednio na komputerze. Czy w Jarvisie można korzystać także z subskrypcji ChatGPT Plus, Claude Pro lub Gemini, określają warunki ich dostawcy, dlatego tego nie obiecuję.'],
+    ['Co dokładnie otrzymam za instalację?', 'Jarvisa zainstalowanego i skonfigurowanego do Państwa pracy: podłączone konta AI, pocztę, kalendarz i WhatsApp, skonfigurowane firmy, ceny i styl odpowiedzi, import kontaktów, 60 minut szkolenia i 14 dni priorytetowej pomocy. Instalacja jest na życzenie i płatna jednorazowo – 99 €. Pobrać i zainstalować Jarvisa mogą Państwo także sami za darmo.'],
     ['Dlaczego płaci się miesięcznie?', 'Plan miesięczny to licencja na korzystanie z Jarvisa i opieka nad nim: bieżące aktualizacje i nowe funkcje, poprawki, kontrola po każdej nowej wersji oraz wsparcie zgodne z planem. Przy płatności rocznej – 12 miesięcy w cenie 10.'],
     ['Co się stanie, jeśli przestanę płacić?', 'Licencja obowiązuje do ostatniego opłaconego dnia. Potem mają Państwo 14 dni na odnowienie, zanim Jarvis się zablokuje. Państwa dane pozostają na Państwa komputerze i mogą je Państwo w każdej chwili wyeksportować.'],
     ['Gdzie są moje dane i kto je widzi?', 'Wszystko jest na Państwa komputerze. Hasła szyfruje Windows, a AI nigdy ich nie otrzymuje. Tekst, który Państwo napiszą, trafia tylko do usługi AI, którą Państwo wybiorą – przy modelu offline nie wychodzi nigdzie. Ja jako sprzedawca nie mam dostępu do Państwa danych; przy zdalnej pomocy – tylko w trakcie połączenia, na które Państwo sami zezwolą i które w każdej chwili mogą zakończyć.'],
