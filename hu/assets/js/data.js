@@ -229,7 +229,9 @@ window.JARVIS_DATA = {
     { id: 'prenos-pc', kategoria: 'sluzby', nazov: 'A Jarvis áthelyezése új számítógépre', cena: 79, ikona: 'move',
       kratko: 'Új számítógép, ugyanaz a Jarvis – minden adattal és bejelentkezéssel.',
       popis: 'Új számítógépet vásárol? Áthelyezem a Jarvist az összes adattal, előzménnyel és beállítással együtt, csatlakoztatom a fiókokat, és ellenőrzöm, hogy minden úgy működik-e, mint azelőtt.' },
-    { id: 'expres', kategoria: 'sluzby', nazov: 'Expressz segítség 2 órán belül', cena: 39, ikona: 'bolt',
+    /* 4. 12. 2026 skrytá (návrh na zárobok, Alex: „Áno, TOP 5“): sľub „do 2 hodín“ sa pri hodine Alexovho času týždenne
+       a maturite nedá dodržať – v obchode sa neukazuje, kým ju Alex znova nezapne (kategoria 'sluzby') */
+    { id: 'expres', kategoria: 'skryte', nazov: 'Expressz segítség 2 órán belül', cena: 39, ikona: 'bolt',
       kratko: 'Ha ég a ház: munkanapon 2 órán belül jelentkezem.',
       popis: 'Egyszeri segítség, ha a dolog nem várhat: munkanapon 8:00 és 18:00 között 2 órán belül jelentkezem, és a problémát képernyőmegosztással megoldjuk.' },
 

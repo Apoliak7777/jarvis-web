@@ -229,7 +229,9 @@ window.JARVIS_DATA = {
     { id: 'prenos-pc', kategoria: 'sluzby', nazov: 'Přenos Jarvise na nový počítač', cena: 79, ikona: 'move',
       kratko: 'Nový počítač, stejný Jarvis – se všemi daty a přihlášeními.',
       popis: 'Kupujete nový počítač? Přenesu Jarvise i se všemi daty, historií a nastaveními, připojím účty a zkontroluji, že vše funguje jako dřív.' },
-    { id: 'expres', kategoria: 'sluzby', nazov: 'Expresní pomoc do 2 hodin', cena: 39, ikona: 'bolt',
+    /* 4. 12. 2026 skrytá (návrh na zárobok, Alex: „Áno, TOP 5“): sľub „do 2 hodín“ sa pri hodine Alexovho času týždenne
+       a maturite nedá dodržať – v obchode sa neukazuje, kým ju Alex znova nezapne (kategoria 'sluzby') */
+    { id: 'expres', kategoria: 'skryte', nazov: 'Expresní pomoc do 2 hodin', cena: 39, ikona: 'bolt',
       kratko: 'Když něco hoří: ozvu se do 2 hodin v pracovní den.',
       popis: 'Jednorázová pomoc, když to nepočká: ozvu se do 2 hodin v pracovní den mezi 8:00 a 18:00 a věc vyřešíme přes sdílení obrazovky.' },
 
