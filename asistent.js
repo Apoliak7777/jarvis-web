@@ -4,7 +4,8 @@
    not reach it. Every text goes in as text. Until the visitor sends a question, nothing is read from or written to their
    browser's storage (§ 109 ods. 8 zák. 452/2021 – the web of the firm may not need any consent for the bubble).
    12/2026 (kontrola očami apoliak.online): the web's own buttons open it (data-jarvis-okienko, window.JarvisAsistent),
-   the firm's own words at the form (note, button, thanks), the messages and the form in one scroll that fits a phone. */
+   the firm's own words at the form (note, hint of the message field, button, thanks), the messages and the form in one
+   scroll that fits a phone. */
 (() => {
   'use strict';
   const script = document.currentScript, id = script?.dataset?.id || '';
@@ -49,7 +50,7 @@
     const lang = T[cfg.lang] ? cfg.lang : 'sk', t = T[lang], color = /^#[0-9a-f]{6}$/i.test(cfg.color || '') ? cfg.color : '#2f6fed';
     // the firm's own words (its settings in Jarvis), else the bubble's own in its language; without the AI no sentence goes
     // with the form – „Teraz neodpovedám hneď…“ is the line of an AI that cannot answer now
-    const note = cfg.note || (cfg.ai ? t.offline : ''), leave = cfg.button || t.leave, thanks = cfg.thanks || t.thanks;
+    const note = cfg.note || (cfg.ai ? t.offline : ''), hint = cfg.hint || t.text, leave = cfg.button || t.leave, thanks = cfg.thanks || t.thanks;
     const host = el('div'); host.style.cssText = 'position:fixed;right:18px;bottom:18px;z-index:2147483000';
     const shadow = host.attachShadow({ mode: 'closed' });
     // the panel as high as the phone shows (dvh: without the browser's bars; vh where dvh is unknown), at most 580 px – the
@@ -82,7 +83,7 @@
     let contactShown = false;
     const contactForm = () => {
       if (contactShown) return; contactShown = true;
-      const name = el('input', { placeholder: t.name, maxlength: 120 }), email = el('input', { type: 'email', placeholder: t.email, maxlength: 200 }), phone = el('input', { type: 'tel', placeholder: t.phone, maxlength: 40 }), text = el('textarea', { placeholder: t.text, maxlength: 2000 }), agree = el('input', { type: 'checkbox' }), err = el('div', { class: 'err', 'aria-live': 'polite' }), btn = el('button', { class: 'send', type: 'submit' }, leave);
+      const name = el('input', { placeholder: t.name, maxlength: 120 }), email = el('input', { type: 'email', placeholder: t.email, maxlength: 200 }), phone = el('input', { type: 'tel', placeholder: t.phone, maxlength: 40 }), text = el('textarea', { placeholder: hint, maxlength: 2000 }), agree = el('input', { type: 'checkbox' }), err = el('div', { class: 'err', 'aria-live': 'polite' }), btn = el('button', { class: 'send', type: 'submit' }, leave);
       const f = el('form', { class: 'contact', onsubmit: async e => {
         e.preventDefault(); err.textContent = '';
         if (!email.value && !phone.value) { err.textContent = t.need; return; }
