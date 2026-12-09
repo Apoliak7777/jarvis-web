@@ -30,10 +30,21 @@ const unb64 = text => Uint8Array.from(atob(text), c => c.charCodeAt(0));
 const url64 = bytes => b64(bytes).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
 const unurl64 = text => unb64(String(text).replace(/-/g, '+').replace(/_/g, '/') + '==='.slice((String(text).length + 3) % 4));
 let link = null;
+// kontrola kódu V5 (5. 12. 2026): the key is kept in the store as a key of the browser that cannot be read (not extractable) –
+// this web shares its storage with the pages of the shop, and as a text any script of the web could take the key away. A
+// phone paired before has it as a text still: it is locked here at the first request (or by the page), and where a browser
+// cannot keep such a key the text stays, so the phone goes on working.
+const locked = value => Boolean(value) && typeof value === 'object' && value.type === 'secret' && value.extractable === false;
 async function connection() {
   if (link) return link;
   const c = await get('spojenie'); if (!c?.ch || !c?.key) return null;
-  link = { ch: c.ch, key: await crypto.subtle.importKey('raw', unurl64(c.key), { name: 'AES-GCM' }, false, ['encrypt', 'decrypt']) };
+  let key = c.key;
+  if (typeof key === 'string') {
+    key = await crypto.subtle.importKey('raw', unurl64(key), { name: 'AES-GCM' }, false, ['encrypt', 'decrypt']);
+    try { await put('spojenie', { ch: c.ch, key }); if (!locked((await get('spojenie'))?.key)) await put('spojenie', { ch: c.ch, key: c.key }); }
+    catch { try { await put('spojenie', { ch: c.ch, key: c.key }); } catch {} }
+  }
+  link = { ch: c.ch, key };
   return link;
 }
 async function seal(key, value, aad) {

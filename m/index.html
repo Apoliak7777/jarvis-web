@@ -47,30 +47,42 @@
    pairing (or Mobil → Pridať Jarvisa na plochu, #plocha) the address of this page is /m/#k=<channel>.<key>&d=<device key> –
    after #, so it stays on the phone and no server ever gets it – and the app added to the home screen from here opens it and
    takes the connection once (never over one it already has). Copy and paste of the same text is the way when iOS opens the app
-   without it. */
+   without it.
+   Kontrola kódu V5 (5. 12. 2026): this web shares its storage with the pages of the shop, and the key lay in it as a text any
+   script of the web could read and take away. Now it is kept as a key of the browser that can be used and never read
+   (WebCrypto, not extractable); a phone paired before gets its key locked at its next start. So the address that carries the
+   connection to the home screen is made only from the key this page was just opened with – a locked one is never read back
+   (Mobil → Pridať Jarvisa na plochu later: the QR code of the PC once more). */
 'use strict';
 (() => {
   const T = { // i18n:off – the phone's language
     sk: { title: 'Jarvis v mobile', ask: 'Spárovať tento mobil s Jarvisom na tvojom PC?', name: 'Názov mobilu', pair: 'Spárovať', scan: 'Tento mobil ešte nie je spojený s Jarvisom. V Jarvisovi na PC otvor Mobil → Cez internet a naskenuj QR kód.', browser: 'Tento prehliadač Jarvisa v mobile nezvládne. Otvor odkaz v Safari (iPhone) alebo v Chrome (Android).', wait: 'Pripájam sa k Jarvisovi…', secure: 'Spojenie je šifrované kľúčom, ktorý má iba tento mobil a tvoje PC.', fail: 'Niečo sa nepodarilo – skús to o chvíľu.',
       paired: 'Mobil je spárovaný. Teraz pridaj Jarvisa na plochu odtiaľto – bude ako appka a pôjdu aj upozornenia:', lead: 'Aby bol Jarvis ako appka a chodili ti upozornenia, pridaj ho na plochu odtiaľto:', step1: 'V Safari ťukni na Zdieľať (v novom Safari je pod •••).', step2: 'Vyber „Pridať na plochu“ a potvrď Pridať.', step3: 'Otvor Jarvisa z plochy – spojí sa sám, nič už neskenuješ.', carried: 'Spojenie je len v adrese tejto stránky za znakom # – ostáva v tomto mobile a na žiadny server nejde.', hint: 'Keby appka na ploche napísala, že nie je spojená, skopíruj spojenie a v appke ťukni Vložiť spojenie.', copy: 'Kopírovať spojenie', copied: 'Skopírované. Otvor Jarvisa z plochy a ťukni Vložiť spojenie.', copyFail: 'Kopírovanie nevyšlo – pridaj Jarvisa na plochu podľa krokov vyššie.', later: 'Pokračovať v Safari',
+      again: 'Spojenie tohto mobilu je uložené tak, že sa z prehliadača nedá prečítať ani skopírovať. Ak chceš Jarvisa na ploche, otvor v Jarvisovi na PC Mobil → Cez internet a naskenuj QR kód v Safari – pridanie na plochu ti ponúkne hneď po spárovaní.',
       home: 'Táto appka na ploche ešte nie je spojená s Jarvisom. Otvor Jarvisa v Safari, ťukni Viac → Mobil → Pridať Jarvisa na plochu a postupuj podľa krokov. Alebo tam ťukni Kopírovať spojenie a vlož ho sem.', paste: 'Vložiť spojenie', field: 'Spojenie zo Safari', join: 'Spojiť', bad: 'Toto nie je spojenie z Jarvisa. V Safari ťukni Kopírovať spojenie a skús to znova.', pasteFail: 'Schránku sa nepodarilo prečítať – podrž prst v políčku nižšie a vyber Vložiť.' },
     en: { title: 'Jarvis on your phone', ask: 'Pair this phone with Jarvis on your PC?', name: 'Phone name', pair: 'Pair', scan: 'This phone is not connected to Jarvis yet. In Jarvis on your PC open Phone → Over the internet and scan the QR code.', browser: 'This browser cannot run Jarvis on your phone. Open the link in Safari (iPhone) or Chrome (Android).', wait: 'Connecting to Jarvis…', secure: 'The connection is encrypted with a key that only this phone and your PC have.', fail: 'Something went wrong – try again in a moment.',
       paired: 'Your phone is paired. Now add Jarvis to your Home Screen from here – it works like an app and notifications work too:', lead: 'To have Jarvis as an app with notifications, add it to your Home Screen from here:', step1: 'In Safari tap Share (in the new Safari it is under •••).', step2: 'Choose “Add to Home Screen” and tap Add.', step3: 'Open Jarvis from the Home Screen – it connects by itself, no more scanning.', carried: 'The connection is only in the address of this page after the # sign – it stays on this phone and never goes to any server.', hint: 'If the app on the Home Screen says it is not connected, copy the connection and tap Paste connection in the app.', copy: 'Copy connection', copied: 'Copied. Open Jarvis from the Home Screen and tap Paste connection.', copyFail: 'Copying did not work – add Jarvis to the Home Screen with the steps above.', later: 'Continue in Safari',
+      again: 'The connection of this phone is stored so that it cannot be read or copied from the browser. To have Jarvis on your Home Screen, open Phone → Over the internet in Jarvis on your PC and scan the QR code in Safari – it offers the Home Screen step right after pairing.',
       home: 'This Home Screen app is not connected to Jarvis yet. Open Jarvis in Safari, tap More → Phone → Add Jarvis to the home screen and follow the steps. Or tap Copy connection there and paste it here.', paste: 'Paste connection', field: 'Connection from Safari', join: 'Connect', bad: 'This is not a Jarvis connection. Tap Copy connection in Safari and try again.', pasteFail: 'The clipboard could not be read – touch and hold the field below and choose Paste.' },
     cs: { title: 'Jarvis v mobilu', ask: 'Spárovat tento mobil s Jarvisem na tvém PC?', name: 'Název mobilu', pair: 'Spárovat', scan: 'Tento mobil ještě není spojený s Jarvisem. V Jarvisovi na PC otevři Mobil → Přes internet a naskenuj QR kód.', browser: 'Tento prohlížeč Jarvise v mobilu nezvládne. Otevři odkaz v Safari (iPhone) nebo v Chrome (Android).', wait: 'Připojuji se k Jarvisovi…', secure: 'Spojení je šifrované klíčem, který má jen tento mobil a tvé PC.', fail: 'Něco se nepovedlo – zkus to za chvíli.',
       paired: 'Mobil je spárovaný. Teď přidej Jarvise na plochu odsud – bude jako aplikace a půjdou i upozornění:', lead: 'Aby byl Jarvis jako aplikace a chodila ti upozornění, přidej ho na plochu odsud:', step1: 'V Safari klepni na Sdílet (v novém Safari je pod •••).', step2: 'Vyber „Přidat na plochu“ a potvrď Přidat.', step3: 'Otevři Jarvise z plochy – spojí se sám, nic už neskenuješ.', carried: 'Spojení je jen v adrese této stránky za znakem # – zůstává v tomto mobilu a na žádný server nejde.', hint: 'Kdyby aplikace na ploše napsala, že není spojená, zkopíruj spojení a v aplikaci klepni na Vložit spojení.', copy: 'Kopírovat spojení', copied: 'Zkopírováno. Otevři Jarvise z plochy a klepni na Vložit spojení.', copyFail: 'Kopírování nevyšlo – přidej Jarvise na plochu podle kroků výše.', later: 'Pokračovat v Safari',
+      again: 'Spojení tohoto mobilu je uložené tak, že se z prohlížeče nedá přečíst ani zkopírovat. Pokud chceš Jarvise na ploše, otevři v Jarvisovi na PC Mobil → Přes internet a naskenuj QR kód v Safari – přidání na plochu ti nabídne hned po spárování.',
       home: 'Tato aplikace na ploše ještě není spojená s Jarvisem. Otevři Jarvise v Safari, klepni na Víc → Mobil → Přidat Jarvise na plochu a postupuj podle kroků. Nebo tam klepni na Kopírovat spojení a vlož ho sem.', paste: 'Vložit spojení', field: 'Spojení ze Safari', join: 'Spojit', bad: 'Tohle není spojení z Jarvise. V Safari klepni na Kopírovat spojení a zkus to znovu.', pasteFail: 'Schránku se nepodařilo přečíst – podrž prst v políčku níže a vyber Vložit.' },
     de: { title: 'Jarvis auf dem Handy', ask: 'Dieses Handy mit Jarvis auf deinem PC koppeln?', name: 'Name des Handys', pair: 'Koppeln', scan: 'Dieses Handy ist noch nicht mit Jarvis verbunden. Öffne in Jarvis auf dem PC Handy → Über das Internet und scanne den QR-Code.', browser: 'Dieser Browser kann Jarvis auf dem Handy nicht ausführen. Öffne den Link in Safari (iPhone) oder Chrome (Android).', wait: 'Verbinde mit Jarvis…', secure: 'Die Verbindung ist mit einem Schlüssel verschlüsselt, den nur dieses Handy und dein PC haben.', fail: 'Etwas ist schiefgelaufen – versuch es gleich noch einmal.',
       paired: 'Das Handy ist gekoppelt. Füge Jarvis jetzt von hier aus zum Home-Bildschirm hinzu – dann ist er wie eine App und Mitteilungen funktionieren auch:', lead: 'Damit Jarvis wie eine App ist und du Mitteilungen bekommst, füge ihn von hier aus zum Home-Bildschirm hinzu:', step1: 'Tippe in Safari auf Teilen (im neuen Safari unter •••).', step2: 'Wähle „Zum Home-Bildschirm“ und tippe auf Hinzufügen.', step3: 'Öffne Jarvis vom Home-Bildschirm – er verbindet sich selbst, du scannst nichts mehr.', carried: 'Die Verbindung steht nur in der Adresse dieser Seite nach dem Zeichen # – sie bleibt auf diesem Handy und geht an keinen Server.', hint: 'Falls die App auf dem Home-Bildschirm meldet, dass sie nicht verbunden ist, kopiere die Verbindung und tippe in der App auf Verbindung einfügen.', copy: 'Verbindung kopieren', copied: 'Kopiert. Öffne Jarvis vom Home-Bildschirm und tippe auf Verbindung einfügen.', copyFail: 'Kopieren hat nicht geklappt – füge Jarvis mit den Schritten oben zum Home-Bildschirm hinzu.', later: 'In Safari weiter',
+      again: 'Die Verbindung dieses Handys ist so gespeichert, dass sie sich im Browser weder lesen noch kopieren lässt. Wenn du Jarvis auf dem Home-Bildschirm haben willst, öffne in Jarvis auf dem PC Handy → Über das Internet und scanne den QR-Code in Safari – den Schritt zum Home-Bildschirm bekommst du gleich nach dem Koppeln.',
       home: 'Diese App auf dem Home-Bildschirm ist noch nicht mit Jarvis verbunden. Öffne Jarvis in Safari, tippe auf Mehr → Handy → Jarvis zum Startbildschirm hinzufügen und folge den Schritten. Oder tippe dort auf Verbindung kopieren und füge sie hier ein.', paste: 'Verbindung einfügen', field: 'Verbindung aus Safari', join: 'Verbinden', bad: 'Das ist keine Verbindung von Jarvis. Tippe in Safari auf Verbindung kopieren und versuch es noch einmal.', pasteFail: 'Die Zwischenablage ließ sich nicht lesen – halte den Finger auf das Feld unten und wähle Einsetzen.' },
     pl: { title: 'Jarvis w telefonie', ask: 'Sparować ten telefon z Jarvisem na twoim PC?', name: 'Nazwa telefonu', pair: 'Sparuj', scan: 'Ten telefon nie jest jeszcze połączony z Jarvisem. W Jarvisie na PC otwórz Telefon → Przez internet i zeskanuj kod QR.', browser: 'Ta przeglądarka nie obsłuży Jarvisa w telefonie. Otwórz link w Safari (iPhone) lub w Chrome (Android).', wait: 'Łączę z Jarvisem…', secure: 'Połączenie jest szyfrowane kluczem, który mają tylko ten telefon i twój PC.', fail: 'Coś poszło nie tak – spróbuj za chwilę.',
       paired: 'Telefon jest sparowany. Teraz dodaj Jarvisa do ekranu początkowego stąd – będzie jak aplikacja i zadziałają też powiadomienia:', lead: 'Żeby Jarvis był jak aplikacja i przychodziły powiadomienia, dodaj go do ekranu początkowego stąd:', step1: 'W Safari stuknij Udostępnij (w nowym Safari jest pod •••).', step2: 'Wybierz „Do ekranu początkowego” i stuknij Dodaj.', step3: 'Otwórz Jarvisa z ekranu początkowego – połączy się sam, niczego już nie skanujesz.', carried: 'Połączenie jest tylko w adresie tej strony po znaku # – zostaje w tym telefonie i nie trafia na żaden serwer.', hint: 'Gdyby aplikacja na ekranie początkowym napisała, że nie jest połączona, skopiuj połączenie i stuknij w niej Wklej połączenie.', copy: 'Kopiuj połączenie', copied: 'Skopiowano. Otwórz Jarvisa z ekranu początkowego i stuknij Wklej połączenie.', copyFail: 'Kopiowanie nie wyszło – dodaj Jarvisa do ekranu początkowego według kroków powyżej.', later: 'Dalej w Safari',
+      again: 'Połączenie tego telefonu jest zapisane tak, że w przeglądarce nie da się go odczytać ani skopiować. Jeśli chcesz mieć Jarvisa na ekranie początkowym, otwórz w Jarvisie na PC Telefon → Przez internet i zeskanuj kod QR w Safari – dodanie do ekranu początkowego pojawi się zaraz po sparowaniu.',
       home: 'Ta aplikacja na ekranie początkowym nie jest jeszcze połączona z Jarvisem. Otwórz Jarvisa w Safari, stuknij Więcej → Telefon → Dodaj Jarvisa do ekranu głównego i postępuj według kroków. Albo stuknij tam Kopiuj połączenie i wklej je tutaj.', paste: 'Wklej połączenie', field: 'Połączenie z Safari', join: 'Połącz', bad: 'To nie jest połączenie z Jarvisa. W Safari stuknij Kopiuj połączenie i spróbuj ponownie.', pasteFail: 'Nie udało się odczytać schowka – przytrzymaj palec na polu poniżej i wybierz Wklej.' },
     hu: { title: 'Jarvis a telefonon', ask: 'Párosítod ezt a telefont a géped Jarvisával?', name: 'A telefon neve', pair: 'Párosítás', scan: 'Ez a telefon még nincs összekötve a Jarvisszal. A gépeden a Jarvisban nyisd meg: Telefon → Interneten át, és olvasd be a QR-kódot.', browser: 'Ez a böngésző nem tudja futtatni a Jarvist a telefonon. Nyisd meg a linket Safariban (iPhone) vagy Chrome-ban (Android).', wait: 'Kapcsolódás a Jarvishoz…', secure: 'A kapcsolatot olyan kulcs titkosítja, amely csak ennél a telefonnál és a gépednél van meg.', fail: 'Valami nem sikerült – próbáld újra kicsit később.',
       paired: 'A telefon párosítva. Most innen add hozzá a Jarvist a Főképernyőhöz – olyan lesz, mint egy app, és az értesítések is működnek:', lead: 'Hogy a Jarvis appként működjön és értesítéseket kapj, innen add hozzá a Főképernyőhöz:', step1: 'A Safariban koppints a Megosztásra (az új Safariban a ••• alatt van).', step2: 'Válaszd a „Főképernyőhöz adás” lehetőséget, és koppints a Hozzáadásra.', step3: 'Nyisd meg a Jarvist a Főképernyőről – magától kapcsolódik, semmit nem kell újra beolvasnod.', carried: 'A kapcsolat csak ennek az oldalnak a címében van a # jel után – ezen a telefonon marad, és semmilyen szerverre nem kerül.', hint: 'Ha a Főképernyőn lévő app azt írja, hogy nincs összekötve, másold ki a kapcsolatot, és az appban koppints a Kapcsolat beillesztésére.', copy: 'Kapcsolat másolása', copied: 'Kimásolva. Nyisd meg a Jarvist a Főképernyőről, és koppints a Kapcsolat beillesztésére.', copyFail: 'A másolás nem sikerült – add hozzá a Jarvist a Főképernyőhöz a fenti lépésekkel.', later: 'Folytatás a Safariban',
+      again: 'Ennek a telefonnak a kapcsolata úgy van elmentve, hogy a böngészőből nem lehet kiolvasni vagy kimásolni. Ha a Jarvist a Főképernyőre szeretnéd, a gépeden a Jarvisban nyisd meg: Telefon → Interneten át, és olvasd be a QR-kódot Safariban – a Főképernyőhöz adás lépése rögtön a párosítás után megjelenik.',
       home: 'Ez a Főképernyőn lévő app még nincs összekötve a Jarvisszal. Nyisd meg a Jarvist a Safariban, koppints: Több → Telefon → A Jarvis hozzáadása a kezdőképernyőhöz, és kövesd a lépéseket. Vagy koppints ott a Kapcsolat másolására, és illeszd be ide.', paste: 'Kapcsolat beillesztése', field: 'Kapcsolat a Safariból', join: 'Összekötés', bad: 'Ez nem a Jarvis kapcsolata. A Safariban koppints a Kapcsolat másolására, és próbáld újra.', pasteFail: 'A vágólapot nem sikerült beolvasni – tartsd az ujjad az alábbi mezőn, és válaszd a Beillesztést.' },
     it: { title: 'Jarvis sul telefono', ask: 'Associare questo telefono a Jarvis sul tuo PC?', name: 'Nome del telefono', pair: 'Associa', scan: 'Questo telefono non è ancora collegato a Jarvis. In Jarvis sul PC apri Telefono → Via internet e inquadra il codice QR.', browser: 'Questo browser non può eseguire Jarvis sul telefono. Apri il link in Safari (iPhone) o in Chrome (Android).', wait: 'Connessione a Jarvis…', secure: 'La connessione è cifrata con una chiave che hanno solo questo telefono e il tuo PC.', fail: 'Qualcosa non ha funzionato – riprova tra poco.',
       paired: 'Il telefono è associato. Ora aggiungi Jarvis alla schermata Home da qui – sarà come un’app e funzioneranno anche le notifiche:', lead: 'Per avere Jarvis come app e ricevere le notifiche, aggiungilo alla schermata Home da qui:', step1: 'In Safari tocca Condividi (nel nuovo Safari è sotto •••).', step2: 'Scegli «Aggiungi alla schermata Home» e tocca Aggiungi.', step3: 'Apri Jarvis dalla schermata Home – si collega da solo, non scansioni più nulla.', carried: 'La connessione è solo nell’indirizzo di questa pagina dopo il segno # – resta su questo telefono e non va a nessun server.', hint: 'Se l’app nella schermata Home dice che non è collegata, copia la connessione e nell’app tocca Incolla connessione.', copy: 'Copia connessione', copied: 'Copiato. Apri Jarvis dalla schermata Home e tocca Incolla connessione.', copyFail: 'La copia non è riuscita – aggiungi Jarvis alla schermata Home con i passaggi qui sopra.', later: 'Continua in Safari',
+      again: 'La connessione di questo telefono è salvata in modo che dal browser non si possa leggere né copiare. Se vuoi Jarvis nella schermata Home, in Jarvis sul PC apri Telefono → Via internet e inquadra il codice QR in Safari – il passaggio per la schermata Home arriva subito dopo l’associazione.',
       home: 'Questa app nella schermata Home non è ancora collegata a Jarvis. Apri Jarvis in Safari, tocca Altro → Telefono → Aggiungi Jarvis alla schermata Home e segui i passaggi. Oppure tocca lì Copia connessione e incollala qui.', paste: 'Incolla connessione', field: 'Connessione da Safari', join: 'Collega', bad: 'Questa non è una connessione di Jarvis. In Safari tocca Copia connessione e riprova.', pasteFail: 'Non è stato possibile leggere gli appunti – tieni premuto il campo qui sotto e scegli Incolla.' },
   }; // i18n:on
   const phone = String(navigator.language || 'sk').slice(0, 2).toLowerCase(), t = T[phone] || T.en;
@@ -81,6 +93,24 @@
   const db = () => new Promise((resolve, reject) => { const r = indexedDB.open('jarvis-tunel', 1); r.onupgradeneeded = () => r.result.createObjectStore('kv'); r.onsuccess = () => resolve(r.result); r.onerror = () => reject(r.error); });
   const get = async key => { const d = await db(); return new Promise(resolve => { const r = d.transaction('kv').objectStore('kv').get(key); r.onsuccess = () => resolve(r.result ?? null); r.onerror = () => resolve(null); }); };
   const put = async (key, value) => { const d = await db(); return new Promise(resolve => { const tr = d.transaction('kv', 'readwrite'); tr.objectStore('kv').put(value, key); tr.oncomplete = () => resolve(); tr.onerror = () => resolve(); }); };
+  // kontrola kódu V5: the key of the connection as the browser keeps it – usable for sealing, never readable again
+  const unurl64 = text => Uint8Array.from(atob(String(text).replace(/-/g, '+').replace(/_/g, '/') + '==='.slice((String(text).length + 3) % 4)), c => c.charCodeAt(0));
+  const locked = value => Boolean(value) && typeof value === 'object' && value.type === 'secret' && value.extractable === false;
+  /** keeps the connection: the channel and the key locked; where a browser cannot keep such a key, as the text it was (the
+   *  phone must go on working) */
+  async function keep(ch, key) {
+    try {
+      await put('spojenie', { ch, key: await crypto.subtle.importKey('raw', unurl64(key), { name: 'AES-GCM' }, false, ['encrypt', 'decrypt']) });
+      if (locked((await get('spojenie'))?.key)) return;
+    } catch {}
+    await put('spojenie', { ch, key });
+  }
+  /** the connection of this phone; a key kept as a text (a phone paired before) is locked now */
+  async function connection() {
+    const c = await get('spojenie');
+    if (c?.ch && typeof c.key === 'string') { await keep(c.ch, c.key); return get('spojenie'); }
+    return c;
+  }
   const model = () => { const ua = navigator.userAgent; return /iPhone/.test(ua) ? 'iPhone' : /iPad/.test(ua) ? 'iPad' : (/Android[^;]*;\s*([^;)]+?)(?:\s+Build|\))/.exec(ua)?.[1] || 'Android').slice(0, 40); };
   const ios = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
   const standalone = () => window.matchMedia?.('(display-mode: standalone)').matches || navigator.standalone === true;
@@ -99,7 +129,7 @@
   async function take(h, byHand = false) {
     const mark = h.ch + '.' + h.device.split('.')[0];
     if (!byHand && ((await get('spojenie')) || (await get('prevzate')) === mark)) return false;
-    await put('spojenie', { ch: h.ch, key: h.key }); await put('cookie', 'jarvis_mobil=' + h.device); await put('prevzate', mark);
+    await keep(h.ch, h.key); await put('cookie', 'jarvis_mobil=' + h.device); await put('prevzate', mark);
     return true;
   }
   /** the service worker that seals the requests of the app; false = it does not control this page yet */
@@ -125,13 +155,16 @@
     show(el('p', {}, t.home), paste, error, form, el('small', {}, t.secure));
   }
 
-  /** Safari of an iPhone: the step to the home screen – this address carries the connection to the app added from here */
-  async function homeScreen(paired) {
+  /** Safari of an iPhone: the step to the home screen – this address carries the connection to the app added from here.
+   *  raw = what this page was opened with (the QR code, a carried connection): the only place the key is still a text */
+  async function homeScreen(paired, raw) {
     const c = await get('spojenie'), cookie = await get('cookie');
     // only a working connection (a phone the PC unpaired gets the QR code again); the PC off is no reason to wait
     const res = !paired && c && cookie ? await fetch('/m/app/api/m/push', { cache: 'no-store' }).catch(() => null) : null;
     if (!c || !cookie || res?.status === 401) { show(el('p', {}, t.scan)); return; }
-    const link = carried(c, cookie);
+    const key = raw?.ok && raw.ch === c.ch ? raw.key : typeof c.key === 'string' ? c.key : '';
+    if (!key) { show(el('p', {}, t.again)); return; }
+    const link = carried({ ch: c.ch, key }, cookie);
     history.replaceState(null, '', link);
     const note = el('p', { class: 'ok', role: 'status' }), copy = el('button', { type: 'button', class: 'ghost' }, t.copy);
     copy.addEventListener('click', async () => { try { await navigator.clipboard.writeText(location.origin + link); note.className = 'ok'; note.textContent = t.copied; } catch { note.className = 'err'; note.textContent = t.copyFail; } });
@@ -148,13 +181,13 @@
     if (location.hash) history.replaceState(null, '', '/m/');
     let fresh = false;
     if (hash.ok && hash.device) fresh = await take(hash);
-    else if (hash.ok && code) { await put('spojenie', { ch: hash.ch, key: hash.key }); await put('cookie', null); }
-    const c = await get('spojenie');
+    else if (hash.ok && code) { await keep(hash.ch, hash.key); await put('cookie', null); }
+    const c = await connection();
     if (!c) { notConnected(); return; }
     show(el('p', {}, t.wait));
     if (!(await worker())) { location.reload(); return; }
     if (!/^[\w-]{8,80}$/.test(code)) {
-      if (ios && !standalone() && (hash.home || hash.device)) return homeScreen(false);
+      if (ios && !standalone() && (hash.home || hash.device)) return homeScreen(false, hash);
       open(fresh); return;
     }
     // a new phone: its name and one tap – the PC gives it its own key (the cookie of the pairing, kept by /m/sw.js)
@@ -167,7 +200,7 @@
         const out = await res.json().catch(() => ({}));
         if (!res.ok) throw new Error(out.error || t.fail);
         // an iPhone in Safari: the app on the home screen has its own storage – the step that carries the connection to it
-        if (ios && !standalone()) return homeScreen(true);
+        if (ios && !standalone()) return homeScreen(true, hash);
         open(true);
       } catch (e) { error.textContent = e.message || t.fail; go.disabled = false; }
     });
