@@ -9,7 +9,16 @@
     try { var c = JSON.parse(localStorage.getItem(KEY) || 'null'); if (c && Array.isArray(c.items)) return c; } catch (e) {}
     return { items: [], mamLicenciu: false, licencia: '' };
   }
-  function write(c) { try { localStorage.setItem(KEY, JSON.stringify(c)); } catch (e) {} badge(); }
+  // Prázdny košík sa do prehliadača neukladá (§ 109 ods. 8 zák. 452/2021): otvorenie košíka nič nezapíše, záznam vznikne až
+  // vložením prvej položky a po vyprázdnení košíka zmizne. Voľba, že návštevník Jarvisa už má, a licencia, ktorú sám zadal,
+  // ostávajú uložené ako doteraz.
+  function write(c) {
+    try {
+      if ((c.items && c.items.length) || c.mamLicenciu || c.licencia) localStorage.setItem(KEY, JSON.stringify(c));
+      else localStorage.removeItem(KEY);
+    } catch (e) {}
+    badge();
+  }
   function product(id) { return D.produkty.filter(function (p) { return p.id === id; })[0] || null; }
 
   /** Pridanie do košíka s pravidlami obchodu: jeden plán, balík obsahuje inštaláciu aj plán. */
