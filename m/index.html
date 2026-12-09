@@ -100,12 +100,29 @@
    *  phone must go on working) */
   async function keep(ch, key) {
     try {
-      await put('spojenie', { ch, key: await crypto.subtle.importKey('raw', unurl64(key), { name: 'AES-GCM' }, false, ['encrypt', 'decrypt']) });
-      if (locked((await get('spojenie'))?.key)) return;
+      if (await lockable()) {
+        await put('spojenie', { ch, key: await crypto.subtle.importKey('raw', unurl64(key), { name: 'AES-GCM' }, false, ['encrypt', 'decrypt']) });
+        if (locked((await get('spojenie'))?.key)) return;
+      }
     } catch {}
     await put('spojenie', { ch, key });
   }
-  /** the connection of this phone; a key kept as a text (a phone paired before) is locked now */
+  /** Can the service worker that serves this phone right now use a locked key? One installed before 3.179.50 cannot – it would
+   *  fail on it and the app would not open. It says nothing to the question, and then the key stays a text for the moment:
+   *  the new worker takes over by itself (a moment later, or at the next start) and locks the key at its first request.
+   *  No worker at all = the one about to be installed is this version's. */
+  async function lockable() {
+    const boss = navigator.serviceWorker.controller;
+    if (!boss) return !(await navigator.serviceWorker.getRegistration?.('/m/'))?.active;
+    if (typeof boss.postMessage !== 'function' || typeof MessageChannel !== 'function') return false;
+    return new Promise(resolve => {
+      const channel = new MessageChannel(), done = value => { clearTimeout(timer); try { channel.port1.close(); } catch {} resolve(value); };
+      const timer = setTimeout(() => done(false), 700);
+      channel.port1.onmessage = event => done(event.data?.ok === true);
+      try { boss.postMessage({ type: 'zamknuty-kluc' }, [channel.port2]); } catch { done(false); }
+    });
+  }
+  /** the connection of this phone; a key kept as a text (a phone paired before) is locked now, when the worker can use it */
   async function connection() {
     const c = await get('spojenie');
     if (c?.ch && typeof c.key === 'string') { await keep(c.ch, c.key); return get('spojenie'); }

@@ -61,7 +61,12 @@ async function open(key, sealed, aad) {
 const here = target => new URL(target, self.location.origin).href;
 self.addEventListener('install', () => self.skipWaiting());
 self.addEventListener('activate', event => event.waitUntil(self.clients.claim()));
-self.addEventListener('message', event => { if (event.data?.type === 'spojenie') link = null; });
+self.addEventListener('message', event => {
+  if (event.data?.type === 'spojenie') link = null;
+  // kontrola kódu V5: the page asks whether the worker in charge can use a locked key – one from before 3.179.50 cannot (it
+  // would fail on it and the app would not open) and says nothing, so the page keeps the key as a text until this one serves
+  if (event.data?.type === 'zamknuty-kluc') event.ports?.[0]?.postMessage({ ok: true });
+});
 
 self.addEventListener('fetch', event => {
   const request = event.request, url = new URL(request.url);
