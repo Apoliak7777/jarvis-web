@@ -1,14 +1,14 @@
 {
  "v": 1,
- "verzia": "3.179.77",
- "id": "53525ece92fa4e0695934f41055b330d",
- "builtAt": "2026-12-10T22:07:21.677Z",
+ "verzia": "3.179.78",
+ "id": "9065a5b5c9cb47fa96485411a5732ab0",
+ "builtAt": "2026-12-10T22:13:05.163Z",
  "edicia": "zakaznik",
- "subor": "https://stiahnut.apoliak.online/Jarvis-3.179.77-zakaznik.zip",
- "velkost": 209917705,
- "sha256": "f1e5a4ce2f2307649bdfe3c9c4b59cbb757611d1182515c457b32a8bfb3fc05b",
- "podpis": "/aUKWHJirILNps2dJXczr4DNEUzYTppxFEaeGY5OXICJMJl1jxfesX3VS2QS7B3aj384CKkp9QyE/SGtt3gwDQ==",
- "vydane": "2026-12-10T22:10:37.702Z",
+ "subor": "https://stiahnut.apoliak.online/Jarvis-3.179.78-zakaznik.zip",
+ "velkost": 209920995,
+ "sha256": "0a6da1f90ab50e3cf977919c607cdb75d65ec4b96996b177c30fef1373d3e45b",
+ "podpis": "sPFvCdMy1CY5SqxJ9Cy7sE78MyUxHxg8YMKmjSQ4STrQl57D1kym+b6W79mXN02GMhkkjlc3bbZGfAlFLmEzDg==",
+ "vydane": "2026-12-10T22:16:44.968Z",
  "instalator": "https://stiahnut.apoliak.sk/Jarvis-Setup.exe",
- "instalatorVelkost": 209937177
+ "instalatorVelkost": 209940467
 }
