@@ -301,7 +301,7 @@ window.JARVIS_DATA = {
       ['Széf', 'Jelszavak és jegyzetek kártyás táblán, AES-256 titkosítással, teljesen offline'],
       ['Csomagok', 'Csomagok magától a levelekből – hol vannak, az átvételi kód és a nyomkövetési link (Packeta, SPS, GLS, DPD, posta…)'],
       ['Garanciák', 'Blokkok és garanciajegyek egy helyen – Jarvis emlékeztet a garancia végére és megírja a reklamációt'],
-      ['Levelek válogatása', 'Jarvis magától válogatja az összes postafiók leveleit, félreteszi a hírleveleket és értesítéseket, csak a fontosra figyelmeztet, reggel és este rövid áttekintést ad – semmit sem küld el és nem töröl']
+      ['Levelek válogatása', 'Jarvis magától válogatja az összes postafiók leveleit, félreteszi a hírleveleket (az értesítéseket csak a kiválasztott feladóktól), csak a fontosra figyelmeztet, reggel és este rövid áttekintést ad – semmit sem küld el és nem töröl']
     ] },
     { kategoria: 'Munka', polozky: [
       ['Kereskedő', 'Érdeklődők a postafiókokból, előkészített válaszok és emlékeztetők – Önnek csak el kell küldenie'],

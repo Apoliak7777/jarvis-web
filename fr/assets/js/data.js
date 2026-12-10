@@ -301,7 +301,7 @@ window.JARVIS_DATA = {
       ['Coffre-fort', 'Mots de passe et notes sur un tableau de cartes, chiffrés AES-256, entièrement hors ligne'],
       ['Colis', 'Les colis du courrier tout seuls – où ils sont, code de retrait et lien de suivi (Packeta, SPS, GLS, DPD, la poste…)'],
       ['Garanties', 'Tickets de caisse et bons de garantie au même endroit – Jarvis rappelle la fin de garantie et prépare la réclamation'],
-      ['Tri du courrier', 'Jarvis trie seul le courrier de toutes les boîtes, range les newsletters et les notifications, ne signale que l\'important et donne un court résumé le matin et le soir – il n\'envoie et ne supprime rien']
+      ['Tri du courrier', 'Jarvis trie seul le courrier de toutes les boîtes, range les newsletters (les notifications uniquement des expéditeurs choisis), ne signale que l’important et donne un court résumé le matin et le soir – il n’envoie et ne supprime rien']
     ] },
     { kategoria: 'Travail', polozky: [
       ['Commercial', 'Prospects issus des boîtes mail, réponses préparées et rappels – vous n’avez plus qu’à envoyer'],

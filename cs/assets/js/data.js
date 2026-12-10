@@ -301,7 +301,7 @@ window.JARVIS_DATA = {
       ['Trezor', 'Hesla a poznámky na nástěnce s kartami, šifrované AES-256, zcela offline'],
       ['Zásilky', 'Balíky z pošty samy – kde jsou, kód k vyzvednutí a odkaz na sledování (Packeta, SPS, GLS, DPD, pošta…)'],
       ['Záruky', 'Účtenky a záruční listy na jednom místě – Jarvis připomene konec záruky a připraví reklamaci'],
-      ['Třídění pošty', 'Jarvis sám třídí poštu ze všech schránek, newslettery a notifikace odloží, upozorní jen na důležité a ráno a večer dá krátký přehled – nic neodešle ani nesmaže']
+      ['Třídění pošty', 'Jarvis sám třídí poštu ze všech schránek, newslettery odloží (notifikace jen od vybraných odesílatelů), upozorní jen na důležité a ráno a večer dá krátký přehled – nic neodešle ani nesmaže']
     ] },
     { kategoria: 'Práce', polozky: [
       ['Obchodník', 'Zájemci ze schránek, připravené odpovědi a připomínky – vy jen odešlete'],

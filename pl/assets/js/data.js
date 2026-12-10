@@ -301,7 +301,7 @@ window.JARVIS_DATA = {
       ['Sejf', 'Hasła i notatki na tablicy z kartami, szyfrowane AES-256, całkowicie offline'],
       ['Przesyłki', 'Paczki z poczty same – gdzie są, kod odbioru i link do śledzenia (Packeta, SPS, GLS, DPD, poczta…)'],
       ['Gwarancje', 'Paragony i karty gwarancyjne w jednym miejscu – Jarvis przypomni o końcu gwarancji i przygotuje reklamację'],
-      ['Sortowanie poczty', 'Jarvis sam sortuje pocztę ze wszystkich skrzynek, odkłada newslettery i powiadomienia, informuje tylko o ważnych i rano i wieczorem daje krótki przegląd – niczego nie wysyła ani nie usuwa']
+      ['Sortowanie poczty', 'Jarvis sam sortuje pocztę ze wszystkich skrzynek, odkłada newslettery (powiadomienia tylko od wybranych nadawców), informuje tylko o ważnych i rano i wieczorem daje krótki przegląd – niczego nie wysyła ani nie usuwa']
     ] },
     { kategoria: 'Praca', polozky: [
       ['Handlowiec', 'Potencjalni klienci ze skrzynek, gotowe odpowiedzi i przypomnienia – Państwu pozostaje tylko wysłać'],

@@ -301,7 +301,7 @@ window.JARVIS_DATA = {
       ['Vault', 'Passwords and notes on a board of cards, AES-256 encrypted, fully offline'],
       ['Parcels', 'Parcels from your mail by themselves – where they are, the pick-up code and the tracking link (Packeta, SPS, GLS, DPD, post…)'],
       ['Warranties', 'Receipts and warranty cards in one place – Jarvis reminds you before the warranty ends and drafts the complaint'],
-      ['Mail sorting', 'Jarvis sorts the mail of all your mailboxes by itself, puts newsletters and notifications away, alerts you only to what matters and gives a short overview in the morning and evening – it sends and deletes nothing']
+      ['Mail sorting', 'Jarvis sorts the mail of all your mailboxes by itself, puts newsletters away (notifications only from selected senders), alerts you only to what matters and gives a short overview in the morning and evening – it sends and deletes nothing']
     ] },
     { kategoria: 'Work', polozky: [
       ['Salesman', 'Leads from your mailboxes, prepared replies and reminders – you just hit send'],

@@ -301,7 +301,7 @@ window.JARVIS_DATA = {
       ['Cassaforte', 'Password e note su una bacheca a schede, cifrate AES-256, completamente offline'],
       ['Pacchi', 'Pacchi dalla posta da soli – dove sono, il codice di ritiro e il link di tracciamento (Packeta, SPS, GLS, DPD, posta…)'],
       ['Garanzie', 'Scontrini e certificati di garanzia in un unico posto – Jarvis ricorda la fine della garanzia e prepara il reclamo'],
-      ['Smistamento della posta', 'Jarvis smista da solo la posta di tutte le caselle, mette da parte newsletter e notifiche, avvisa solo per ciò che conta e la mattina e la sera dà un breve riepilogo – non invia né elimina nulla']
+      ['Smistamento della posta', 'Jarvis smista da solo la posta di tutte le caselle, mette da parte newsletter (notifiche solo da mittenti selezionati), avvisa solo per ciò che conta e la mattina e la sera dà un breve riepilogo – non invia né elimina nulla']
     ] },
     { kategoria: 'Lavoro', polozky: [
       ['Commerciante', 'Potenziali clienti dalle caselle di posta, risposte già pronte e promemoria: a Lei basta inviare'],

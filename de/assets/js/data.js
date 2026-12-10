@@ -301,7 +301,7 @@ window.JARVIS_DATA = {
       ['Tresor', 'Passwörter und Notizen auf einer Kartenpinnwand, AES-256-verschlüsselt, komplett offline'],
       ['Pakete', 'Pakete automatisch aus der Post – wo sie sind, der Abholcode und der Link zur Sendungsverfolgung (Packeta, SPS, GLS, DPD, Post…)'],
       ['Garantien', 'Kassenbons und Garantiescheine an einem Ort – Jarvis erinnert vor dem Garantieende und bereitet die Reklamation vor'],
-      ['Postsortierung', 'Jarvis sortiert die Post aller Postfächer selbst, legt Newsletter und Benachrichtigungen weg, meldet nur Wichtiges und gibt morgens und abends einen kurzen Überblick – es sendet und löscht nichts']
+      ['Postsortierung', 'Jarvis sortiert die Post aller Postfächer selbst, legt Newsletter weg (Benachrichtigungen nur von ausgewählten Absendern), meldet nur Wichtiges und gibt morgens und abends einen kurzen Überblick – es sendet und löscht nichts']
     ] },
     { kategoria: 'Arbeit', polozky: [
       ['Händler', 'Interessenten aus den Postfächern, vorbereitete Antworten und Erinnerungen – Sie müssen nur noch senden'],

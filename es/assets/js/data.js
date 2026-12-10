@@ -301,7 +301,7 @@ window.JARVIS_DATA = {
       ['Caja fuerte', 'Contraseñas y notas en un tablero de tarjetas, cifradas con AES-256, totalmente sin conexión'],
       ['Envíos', 'Paquetes del correo automáticamente – dónde están, código de recogida y enlace de seguimiento (Packeta, SPS, GLS, DPD, correos…)'],
       ['Garantías', 'Tiques y garantías en un solo lugar – Jarvis recuerda el fin de la garantía y prepara la reclamación'],
-      ['Ordenación del correo', 'Jarvis ordena solo el correo de todos los buzones, aparta boletines y notificaciones, avisa solo de lo importante y por la mañana y por la tarde da un breve resumen – no envía ni borra nada']
+      ['Ordenación del correo', 'Jarvis ordena solo el correo de todos los buzones, aparta boletines (notificaciones solo de remitentes seleccionados), avisa solo de lo importante y por la mañana y por la tarde da un breve resumen – no envía ni borra nada']
     ] },
     { kategoria: 'Trabajo', polozky: [
       ['Comercial', 'Interesados de los buzones, respuestas preparadas y recordatorios: usted solo envía'],
