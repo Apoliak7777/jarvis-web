@@ -52,7 +52,10 @@
    script of the web could read and take away. Now it is kept as a key of the browser that can be used and never read
    (WebCrypto, not extractable); a phone paired before gets its key locked at its next start. So the address that carries the
    connection to the home screen is made only from the key this page was just opened with – a locked one is never read back
-   (Mobil → Pridať Jarvisa na plochu later: the QR code of the PC once more). */
+   (Mobil → Pridať Jarvisa na plochu later: the QR code of the PC once more).
+   Druhý právny posudok (5. 12. 2026, riadok 9): the page made its store the moment it was opened, paired or not. Now a page
+   that is only opened – no QR code, no connection – keeps nothing in the browser: no store, no service worker, nothing else.
+   The store is made when there is a connection to keep, and a phone paired before finds its own as it always did. */
 'use strict';
 (() => {
   const T = { // i18n:off – the phone's language
@@ -90,8 +93,36 @@
   const app = document.getElementById('app');
   const el = (tag, attrs = {}, ...kids) => { const n = document.createElement(tag); for (const [k, v] of Object.entries(attrs)) n.setAttribute(k, v); for (const kid of kids) if (kid !== null && kid !== undefined) n.append(kid instanceof Node ? kid : document.createTextNode(String(kid))); return n; };
   const show = (...kids) => app.replaceChildren(el('img', { src: 'icon-192.png', width: '72', height: '72', alt: '' }), el('h1', {}, t.title), ...kids);
-  const db = () => new Promise((resolve, reject) => { const r = indexedDB.open('jarvis-tunel', 1); r.onupgradeneeded = () => r.result.createObjectStore('kv'); r.onsuccess = () => resolve(r.result); r.onerror = () => reject(r.error); });
-  const get = async key => { const d = await db(); return new Promise(resolve => { const r = d.transaction('kv').objectStore('kv').get(key); r.onsuccess = () => resolve(r.result ?? null); r.onerror = () => resolve(null); }); };
+  // Druhý právny posudok 5. 12. 2026 (§ 109 ods. 8 zák. 452/2021): a page that is only opened keeps nothing in the browser –
+  // not even an empty store. Opening a store that is not there makes it, so reading opens it only when it is there (or the
+  // service worker of a paired phone is – stored() below); only put() makes it, and put() is reached only with a connection
+  // to keep (the QR code, a connection carried in the address or pasted by hand). Its name, the store kv and the keys in it
+  // are as they were (paired phones, /m/sw.js).
+  let made = false;
+  const db = () => new Promise((resolve, reject) => { const r = indexedDB.open('jarvis-tunel', 1); r.onupgradeneeded = () => r.result.createObjectStore('kv'); r.onsuccess = () => { made = true; resolve(r.result); }; r.onerror = () => reject(r.error); });
+  /** Is the store of this web in this browser? Found out without making it. */
+  async function stored() {
+    if (typeof indexedDB.databases === 'function') {
+      // the list of the stores of this web (Safari 14, Chrome 71, Firefox 126) – looking at it makes nothing
+      const list = await Promise.race([indexedDB.databases(), new Promise(resolve => setTimeout(resolve, 1500))]).catch(() => null);
+      if (Array.isArray(list)) {
+        if (list.some(d => d?.name === 'jarvis-tunel')) return true;
+        // not on the list = no store. Only a phone that was paired has the service worker of the app: with it here the
+        // store is opened as before, whatever the list says (a paired phone must never look like a new one)
+        try { return Boolean(await navigator.serviceWorker.getRegistration?.('/m/')); } catch { return false; }
+      }
+    }
+    // no list (Firefox before 126) or no answer from it: opened without a version. A store that is there opens as it is;
+    // one that is not would be made now – that making is aborted, so nothing stays
+    return new Promise((resolve, reject) => {
+      const r = indexedDB.open('jarvis-tunel'); let fresh = false;
+      r.onupgradeneeded = () => { fresh = true; r.transaction.abort(); };
+      r.onerror = event => { event.preventDefault(); if (fresh) resolve(false); else reject(r.error); };
+      // made after all (the abort did not hold): an empty store without kv must not stay – no phone could ever pair into it
+      r.onsuccess = () => { r.result.close(); if (!fresh) { resolve(true); return; } const gone = indexedDB.deleteDatabase('jarvis-tunel'); gone.onsuccess = gone.onerror = gone.onblocked = () => resolve(false); };
+    });
+  }
+  const get = async key => { if (!made && !(made = await stored())) return null; const d = await db(); return new Promise(resolve => { const r = d.transaction('kv').objectStore('kv').get(key); r.onsuccess = () => resolve(r.result ?? null); r.onerror = () => resolve(null); }); };
   const put = async (key, value) => { const d = await db(); return new Promise(resolve => { const tr = d.transaction('kv', 'readwrite'); tr.objectStore('kv').put(value, key); tr.oncomplete = () => resolve(); tr.onerror = () => resolve(); }); };
   // kontrola kódu V5: the key of the connection as the browser keeps it – usable for sealing, never readable again
   const unurl64 = text => Uint8Array.from(atob(String(text).replace(/-/g, '+').replace(/_/g, '/') + '==='.slice((String(text).length + 3) % 4)), c => c.charCodeAt(0));
