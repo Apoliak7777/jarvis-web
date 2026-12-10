@@ -55,7 +55,10 @@
    (Mobil → Pridať Jarvisa na plochu later: the QR code of the PC once more).
    Druhý právny posudok (5. 12. 2026, riadok 9): the page made its store the moment it was opened, paired or not. Now a page
    that is only opened – no QR code, no connection – keeps nothing in the browser: no store, no service worker, nothing else.
-   The store is made when there is a connection to keep, and a phone paired before finds its own as it always did. */
+   The store is made when there is a connection to keep, and a phone paired before finds its own as it always did.
+   10. 12. 2026: not even a browser without the list of its stores (Firefox before 126) is left with a trace – the page no
+   longer opens the store to find out whether it is there (an opening whose making was aborted still left an empty entry:
+   Chromium a folder on the disk, WebKit an entry in the data of the web); a paired phone is known by its service worker. */
 'use strict';
 (() => {
   const T = { // i18n:off – the phone's language
@@ -100,27 +103,19 @@
   // are as they were (paired phones, /m/sw.js).
   let made = false;
   const db = () => new Promise((resolve, reject) => { const r = indexedDB.open('jarvis-tunel', 1); r.onupgradeneeded = () => r.result.createObjectStore('kv'); r.onsuccess = () => { made = true; resolve(r.result); }; r.onerror = () => reject(r.error); });
-  /** Is the store of this web in this browser? Found out without making it. */
+  /** Is the store of this web in this browser? Found out without making it, and without opening it: a store that is not
+   *  there is made the moment it is opened, and even when that making is aborted the browser keeps an empty trace of it –
+   *  Chromium a folder on the disk, WebKit an entry in the data of this web (sonda 10. 12. 2026). */
   async function stored() {
     if (typeof indexedDB.databases === 'function') {
       // the list of the stores of this web (Safari 14, Chrome 71, Firefox 126) – looking at it makes nothing
       const list = await Promise.race([indexedDB.databases(), new Promise(resolve => setTimeout(resolve, 1500))]).catch(() => null);
-      if (Array.isArray(list)) {
-        if (list.some(d => d?.name === 'jarvis-tunel')) return true;
-        // not on the list = no store. Only a phone that was paired has the service worker of the app: with it here the
-        // store is opened as before, whatever the list says (a paired phone must never look like a new one)
-        try { return Boolean(await navigator.serviceWorker.getRegistration?.('/m/')); } catch { return false; }
-      }
+      if (Array.isArray(list) && list.some(d => d?.name === 'jarvis-tunel')) return true;
     }
-    // no list (Firefox before 126) or no answer from it: opened without a version. A store that is there opens as it is;
-    // one that is not would be made now – that making is aborted, so nothing stays
-    return new Promise((resolve, reject) => {
-      const r = indexedDB.open('jarvis-tunel'); let fresh = false;
-      r.onupgradeneeded = () => { fresh = true; r.transaction.abort(); };
-      r.onerror = event => { event.preventDefault(); if (fresh) resolve(false); else reject(r.error); };
-      // made after all (the abort did not hold): an empty store without kv must not stay – no phone could ever pair into it
-      r.onsuccess = () => { r.result.close(); if (!fresh) { resolve(true); return; } const gone = indexedDB.deleteDatabase('jarvis-tunel'); gone.onsuccess = gone.onerror = gone.onblocked = () => resolve(false); };
-    });
+    // not on the list, no list (Firefox before 126) or no answer from it: only a phone that was paired has the service worker
+    // of the app – every start of a paired phone registers it (worker() below, since this page came on 31. 10. 2026) – and
+    // with it here the store is opened as before, whatever the list says (a paired phone must never look like a new one)
+    try { return Boolean(await navigator.serviceWorker.getRegistration?.('/m/')); } catch { return false; }
   }
   const get = async key => { if (!made && !(made = await stored())) return null; const d = await db(); return new Promise(resolve => { const r = d.transaction('kv').objectStore('kv').get(key); r.onsuccess = () => resolve(r.result ?? null); r.onerror = () => resolve(null); }); };
   const put = async (key, value) => { const d = await db(); return new Promise(resolve => { const tr = d.transaction('kv', 'readwrite'); tr.objectStore('kv').put(value, key); tr.oncomplete = () => resolve(); tr.onerror = () => resolve(); }); };
