@@ -220,7 +220,8 @@ window.JARVIS_DATA = {
     { id: 'modul-siete', modul: 'siete', kategoria: 'rozsirenia', nazov: 'Social media', mesacne: 15, ikona: 'chart',
       zaklad: 'Video editing by its text – a deleted sentence disappears from the video, “um” and silence are removed, subtitles word by word in the company’s colors and a format for each network',
       kratko: 'Facebook, Instagram, LinkedIn and YouTube of each company separately – Jarvis publishes approved posts by itself at their scheduled time',
-      popis: 'Short subtitled clips from a long video, and posts that Jarvis publishes by itself on Facebook, Instagram, LinkedIn and YouTube for each company separately – the offline model proposes the plan and the texts.' },
+      popis: 'Short subtitled clips from a long video, and posts that Jarvis publishes by itself on Facebook, Instagram, LinkedIn and YouTube for each company separately – the offline model or a connected AI service proposes the plan and the texts.',
+      poznamka: 'To connect the networks you need your own free developer apps from Meta and LinkedIn (the LinkedIn one requires a company page on LinkedIn) and Google set up in Jarvis – the guide is in Jarvis. Facebook: a page you manage; Instagram: a professional account linked to the page; LinkedIn: for now only a personal profile, the sign-in lasts 60 days; TikTok not yet. A post goes out when Jarvis is running at its scheduled time.' },
 
     { id: 'appka', kategoria: 'sluzby', nazov: 'Custom app in Jarvis', cena: 490, ikona: 'app',
       kratko: 'A small app made exactly for your business – a register, a calculator, a form.',
@@ -407,6 +408,6 @@ window.JARVIS_DATA = {
     ['Can I change my plan?', 'At any time. A higher plan applies from when you pay the difference, a lower one from the next period.'],
     ['How do I pay?', 'By bank transfer to the account given in the order – scan the SEPA QR code in your banking app or pay using the IBAN. A monthly plan is paid in advance for a month, a yearly one for 12 months. After payment I will send you the licence key by e-mail. Card payment is coming.'],
     ['Can I withdraw from the contract?', 'A consumer may withdraw from a contract concluded at a distance within 14 days without giving a reason. If, when ordering, they ask me to start earlier, they pay only the proportionate part for what has already been provided, and once the service has been fully provided or the supply of digital content has begun, the right of withdrawal ends. Details are in the terms and conditions.'],
-    ['What if something goes wrong?', 'After every update Jarvis checks itself and logs any error. Write to me and I’ll reply within the time set by your plan; when it’s urgent, there is Express help within 2 hours.']
+    ['What if something goes wrong?', 'After every update Jarvis checks itself and logs any error. Write to me and I’ll reply within the time set by your plan.']
   ]
 };

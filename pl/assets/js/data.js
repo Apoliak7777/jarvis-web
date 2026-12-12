@@ -220,7 +220,8 @@ window.JARVIS_DATA = {
     { id: 'modul-siete', modul: 'siete', kategoria: 'rozsirenia', nazov: 'Media społecznościowe', mesacne: 15, ikona: 'chart',
       zaklad: 'Montaż wideo według tekstu – usunięte zdanie znika z wideo, bez „yyy” i ciszy, napisy słowo po słowie w kolorach firmy i format dla każdej sieci',
       kratko: 'Facebook, Instagram, LinkedIn i YouTube każdej firmy osobno – zatwierdzone posty Jarvis sam opublikuje o zaplanowanej porze',
-      popis: 'Z długiego wideo krótkie klipy z napisami i posty, które Jarvis sam opublikuje na Facebooku, Instagramie, LinkedInie i YouTube każdej firmie osobno – plan i teksty zaproponuje model offline.' },
+      popis: 'Z długiego wideo krótkie klipy z napisami i posty, które Jarvis sam opublikuje na Facebooku, Instagramie, LinkedInie i YouTube każdej firmie osobno – plan i teksty zaproponuje model offline lub podłączona usługa AI.',
+      poznamka: 'Do połączenia sieci potrzebują Państwo własnych bezpłatnych aplikacji deweloperskich Meta i LinkedIn (aplikacja LinkedIn wymaga strony firmowej na LinkedInie) oraz Google skonfigurowanego w Jarvisie – instrukcja jest w Jarvisie. Facebook: strona, którą Państwo zarządzają; Instagram: konto profesjonalne połączone ze stroną; LinkedIn: na razie tylko profil osobisty, logowanie jest ważne 60 dni; TikTok jeszcze nie. Post zostanie opublikowany, jeśli Jarvis działa w zaplanowanym czasie.' },
 
     { id: 'appka', kategoria: 'sluzby', nazov: 'Aplikacja na zamówienie w Jarvisie', cena: 490, ikona: 'app',
       kratko: 'Mała aplikacja dokładnie dla Państwa biznesu – ewidencja, kalkulator, formularz.',
@@ -407,6 +408,6 @@ window.JARVIS_DATA = {
     ['Czy mogę zmienić plan?', 'W każdej chwili. Wyższy plan obowiązuje od zapłaty różnicy, niższy – od następnego okresu.'],
     ['Jak się płaci?', 'Przelewem na konto według zamówienia – w aplikacji bankowej wystarczy zeskanować kod QR SEPA lub zapłacić na numer IBAN. Plan miesięczny płatny jest z góry na miesiąc, roczny na 12 miesięcy. Po zapłacie wyślę Państwu klucz licencyjny e-mailem. Płatność kartą zostanie dodana.'],
     ['Czy mogę odstąpić od umowy?', 'Konsument może odstąpić od umowy zawartej na odległość w ciągu 14 dni bez podania przyczyny. Jeśli w zamówieniu poprosi, abym zaczął wcześniej, zapłaci tylko proporcjonalną część za już wykonane świadczenie, a po pełnym wykonaniu usługi lub rozpoczęciu dostarczania treści cyfrowych prawo do odstąpienia wygasa. Szczegóły znajdują się w regulaminie.'],
-    ['Co, jeśli coś się zepsuje?', 'Po każdej aktualizacji Jarvis sam się sprawdza i zapisuje błąd. Proszę napisać do mnie, a odezwę się w czasie zgodnym z Państwa planem; gdy się pali, jest do dyspozycji Pomoc ekspresowa w ciągu 2 godzin.']
+    ['Co, jeśli coś się zepsuje?', 'Po każdej aktualizacji Jarvis sam się sprawdza i zapisuje błąd. Proszę napisać do mnie, a odezwę się w czasie zgodnym z Państwa planem.']
   ]
 };

@@ -220,7 +220,8 @@ window.JARVIS_DATA = {
     { id: 'modul-siete', modul: 'siete', kategoria: 'rozsirenia', nazov: 'Soziale Netzwerke', mesacne: 15, ikona: 'chart',
       zaklad: 'Videoschnitt nach dem Text – ein gelöschter Satz verschwindet aus dem Video, weg mit „äh“ und Stille, Untertitel Wort für Wort in den Farben der Firma und ein Format für jedes Netzwerk',
       kratko: 'Facebook, Instagram, LinkedIn und YouTube jeder Firma getrennt – freigegebene Beiträge veröffentlicht Jarvis selbst zur geplanten Zeit',
-      popis: 'Aus einem langen Video kurze Clips mit Untertiteln und Beiträge, die Jarvis selbst auf Facebook, Instagram, LinkedIn und YouTube für jede Firma getrennt veröffentlicht – Plan und Texte schlägt das Offline-Modell vor.' },
+      popis: 'Aus einem langen Video kurze Clips mit Untertiteln und Beiträge, die Jarvis selbst auf Facebook, Instagram, LinkedIn und YouTube für jede Firma getrennt veröffentlicht – Plan und Texte schlägt das Offline-Modell oder ein verbundener KI-Dienst vor.',
+      poznamka: 'Zum Verbinden der Netzwerke brauchen Sie eigene kostenlose Entwickler-Apps von Meta und LinkedIn (die von LinkedIn setzt eine Unternehmensseite auf LinkedIn voraus) und Google, eingerichtet in Jarvis – die Anleitung finden Sie in Jarvis. Facebook: eine Seite, die Sie verwalten; Instagram: ein professionelles Konto, das mit der Seite verknüpft ist; LinkedIn: vorerst nur ein persönliches Profil, die Anmeldung gilt 60 Tage; TikTok noch nicht. Ein Beitrag wird veröffentlicht, wenn Jarvis zu seiner Zeit läuft.' },
 
     { id: 'appka', kategoria: 'sluzby', nazov: 'App nach Maß in Jarvis', cena: 490, ikona: 'app',
       kratko: 'Eine kleine App genau für Ihr Geschäft – Verwaltung, Rechner, Formular.',
@@ -407,6 +408,6 @@ window.JARVIS_DATA = {
     ['Kann ich den Tarif wechseln?', 'Jederzeit. Ein höherer Tarif gilt ab der Zahlung der Differenz, ein niedrigerer ab dem nächsten Zeitraum.'],
     ['Wie wird bezahlt?', 'Per Überweisung auf das in der Bestellung genannte Konto – scannen Sie den SEPA-QR-Code in Ihrer Banking-App oder zahlen Sie per IBAN. Der Monatstarif wird im Voraus für einen Monat bezahlt, der Jahrestarif für 12 Monate. Nach der Zahlung schicke ich Ihnen den Lizenzschlüssel per E-Mail. Die Kartenzahlung kommt noch dazu.'],
     ['Kann ich den Vertrag widerrufen?', 'Ein Verbraucher kann einen im Fernabsatz geschlossenen Vertrag innerhalb von 14 Tagen ohne Angabe von Gründen widerrufen. Verlangt er bei der Bestellung, dass ich früher beginne, zahlt er nur den anteiligen Betrag für die bereits erbrachte Leistung, und nach vollständiger Erbringung der Dienstleistung oder dem Beginn der Bereitstellung digitaler Inhalte erlischt das Widerrufsrecht. Einzelheiten stehen in den Allgemeinen Geschäftsbedingungen.'],
-    ['Was, wenn etwas schiefgeht?', 'Nach jedem Update prüft sich Jarvis selbst und hält Fehler fest. Schreiben Sie mir, dann melde ich mich innerhalb der in Ihrem Tarif vorgesehenen Zeit; wenn es brennt, gibt es die Expresshilfe innerhalb von 2 Stunden.']
+    ['Was, wenn etwas schiefgeht?', 'Nach jedem Update prüft sich Jarvis selbst und hält Fehler fest. Schreiben Sie mir, dann melde ich mich innerhalb der in Ihrem Tarif vorgesehenen Zeit.']
   ]
 };

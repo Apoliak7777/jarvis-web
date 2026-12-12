@@ -220,7 +220,8 @@ window.JARVIS_DATA = {
     { id: 'modul-siete', modul: 'siete', kategoria: 'rozsirenia', nazov: 'Réseaux sociaux', mesacne: 15, ikona: 'chart',
       zaklad: 'Montage vidéo d’après le texte – une phrase supprimée disparaît de la vidéo, fini les «euh» et les silences, sous-titres mot par mot aux couleurs de l’entreprise et un format pour chaque réseau',
       kratko: 'Facebook, Instagram, LinkedIn et YouTube de chaque entreprise séparément – Jarvis publie lui-même les publications approuvées à l’heure prévue',
-      popis: 'D’une longue vidéo, de courts clips sous-titrés et des publications que Jarvis publie lui-même sur Facebook, Instagram, LinkedIn et YouTube pour chaque entreprise séparément – le modèle hors ligne propose le planning et les textes.' },
+      popis: 'D’une longue vidéo, de courts clips sous-titrés et des publications que Jarvis publie lui-même sur Facebook, Instagram, LinkedIn et YouTube pour chaque entreprise séparément – le modèle hors ligne ou un service d’IA connecté propose le planning et les textes.',
+      poznamka: 'Pour connecter les réseaux, il vous faut vos propres applications de développeur gratuites chez Meta et LinkedIn (celle de LinkedIn exige une page entreprise sur LinkedIn) et Google configuré dans Jarvis – le guide se trouve dans Jarvis. Facebook : une page que vous gérez ; Instagram : un compte professionnel relié à la page ; LinkedIn : pour l’instant seulement un profil personnel, la connexion vaut 60 jours ; TikTok pas encore. Une publication part si Jarvis est en marche à l’heure prévue.' },
 
     { id: 'appka', kategoria: 'sluzby', nazov: 'Appli sur mesure dans Jarvis', cena: 490, ikona: 'app',
       kratko: 'Une petite appli faite exactement pour votre activité – registre, calculatrice, formulaire.',
@@ -407,6 +408,6 @@ window.JARVIS_DATA = {
     ['Puis-je changer de plan ?', 'À tout moment. Un plan supérieur s’applique dès le paiement de la différence, un plan inférieur à partir de la période suivante.'],
     ['Comment payer ?', 'Par virement sur le compte indiqué dans la commande – scannez le code QR SEPA dans l’application de votre banque ou payez avec l’IBAN. Un plan mensuel se paie d’avance pour un mois, un plan annuel pour 12 mois. Après le paiement, je vous envoie la clé de licence par e-mail. Le paiement par carte arrive bientôt.'],
     ['Puis-je me rétracter du contrat ?', 'Le consommateur peut se rétracter d’un contrat conclu à distance dans un délai de 14 jours sans avoir à motiver sa décision. S’il demande lors de la commande que je commence plus tôt, il ne paie que la part proportionnelle de la prestation déjà fournie, et une fois le service entièrement fourni ou la fourniture du contenu numérique commencée, le droit de rétractation s’éteint. Les détails figurent dans les conditions générales de vente.'],
-    ['Et si quelque chose tombe en panne ?', 'Après chaque mise à jour, Jarvis se contrôle lui-même et enregistre l’erreur. Écrivez-moi et je vous répondrai dans le délai prévu par votre plan ; en cas d’urgence, il y a l’Aide express sous 2 heures.']
+    ['Et si quelque chose tombe en panne ?', 'Après chaque mise à jour, Jarvis se contrôle lui-même et enregistre l’erreur. Écrivez-moi et je vous répondrai dans le délai prévu par votre plan.']
   ]
 };

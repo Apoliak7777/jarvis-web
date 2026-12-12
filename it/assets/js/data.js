@@ -220,7 +220,8 @@ window.JARVIS_DATA = {
     { id: 'modul-siete', modul: 'siete', kategoria: 'rozsirenia', nazov: 'Social network', mesacne: 15, ikona: 'chart',
       zaklad: 'Montaggio video in base al testo – la frase cancellata sparisce dal video, via gli «ehm» e i silenzi, sottotitoli parola per parola nei colori dell’azienda e un formato per ogni rete',
       kratko: 'Facebook, Instagram, LinkedIn e YouTube di ogni azienda separatamente – i post approvati li pubblica Jarvis da solo all’ora prevista',
-      popis: 'Da un video lungo clip brevi con sottotitoli e post che Jarvis pubblica da solo su Facebook, Instagram, LinkedIn e YouTube per ogni azienda separatamente – il piano e i testi li propone il modello offline.' },
+      popis: 'Da un video lungo clip brevi con sottotitoli e post che Jarvis pubblica da solo su Facebook, Instagram, LinkedIn e YouTube per ogni azienda separatamente – il piano e i testi li propone il modello offline o un servizio di IA collegato.',
+      poznamka: 'Per collegare le reti Le servono app per sviluppatori proprie e gratuite di Meta e LinkedIn (quella di LinkedIn richiede una pagina aziendale su LinkedIn) e Google configurato in Jarvis – la guida è in Jarvis. Facebook: una pagina che gestisce Lei; Instagram: un account professionale collegato alla pagina; LinkedIn: per ora solo un profilo personale, l’accesso vale 60 giorni; TikTok non ancora. Un post viene pubblicato se all’ora prevista Jarvis è in funzione.' },
 
     { id: 'appka', kategoria: 'sluzby', nazov: 'App su misura in Jarvis', cena: 490, ikona: 'app',
       kratko: 'Una piccola app pensata per la Sua attività: registro, calcolatrice, modulo.',
@@ -407,6 +408,6 @@ window.JARVIS_DATA = {
     ['Posso cambiare piano?', 'In qualsiasi momento. Un piano superiore è valido dal pagamento della differenza, uno inferiore dal periodo successivo.'],
     ['Come si paga?', 'Con bonifico bancario secondo l’ordine: basta inquadrare il codice QR SEPA con l’app della Sua banca oppure pagare con l’IBAN. Il piano mensile si paga in anticipo per un mese, quello annuale per 12 mesi. Dopo il pagamento Le invio la chiave di licenza via e-mail. Il pagamento con carta verrà aggiunto prossimamente.'],
     ['Posso recedere dal contratto?', 'Il consumatore può recedere da un contratto concluso a distanza entro 14 giorni senza indicarne il motivo. Se all’ordine chiede che io inizi prima, paga solo la parte proporzionale alla prestazione già fornita e, una volta eseguito integralmente il servizio o iniziata la fornitura del contenuto digitale, il diritto di recesso si estingue. I dettagli sono nelle condizioni di vendita.'],
-    ['E se qualcosa non funziona?', 'Dopo ogni aggiornamento Jarvis si controlla da solo e annota gli eventuali errori. Mi scriva e risponderò nei tempi previsti dal Suo piano; in caso di emergenza c’è l’Assistenza express entro 2 ore.']
+    ['E se qualcosa non funziona?', 'Dopo ogni aggiornamento Jarvis si controlla da solo e annota gli eventuali errori. Mi scriva e risponderò nei tempi previsti dal Suo piano.']
   ]
 };

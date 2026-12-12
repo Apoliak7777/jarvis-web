@@ -220,7 +220,8 @@ window.JARVIS_DATA = {
     { id: 'modul-siete', modul: 'siete', kategoria: 'rozsirenia', nazov: 'Sociální sítě', mesacne: 15, ikona: 'chart',
       zaklad: 'Střih videa podle textu – smazaná věta zmizí z videa, pryč „ehm“ a ticho, titulky slovo po slově v barvách firmy a formát pro každou síť',
       kratko: 'Facebook, Instagram, LinkedIn a YouTube každé firmy zvlášť – schválené příspěvky Jarvis zveřejní sám v jejich čas',
-      popis: 'Z dlouhého videa krátké klipy s titulky a příspěvky, které Jarvis sám zveřejní na Facebooku, Instagramu, LinkedInu a YouTube každé firmě zvlášť – plán a texty navrhne offline model.' },
+      popis: 'Z dlouhého videa krátké klipy s titulky a příspěvky, které Jarvis sám zveřejní na Facebooku, Instagramu, LinkedInu a YouTube každé firmě zvlášť – plán a texty navrhne offline model nebo připojená AI služba.',
+      poznamka: 'Pro připojení sítí potřebujete vlastní bezplatné vývojářské aplikace Meta a LinkedIn (ta vyžaduje firemní stránku na LinkedInu) a Google nastavený v Jarvisu – návod je v Jarvisu. Facebook: stránka, kterou spravujete; Instagram: profesionální účet propojený se stránkou; LinkedIn: zatím jen osobní profil, přihlášení platí 60 dní; TikTok zatím ne. Příspěvek vyjde, když Jarvis v jeho čas běží.' },
 
     { id: 'appka', kategoria: 'sluzby', nazov: 'Aplikace na míru v Jarvisu', cena: 490, ikona: 'app',
       kratko: 'Malá aplikace přesně pro váš byznys – evidence, kalkulačka, formulář.',
@@ -407,6 +408,6 @@ window.JARVIS_DATA = {
     ['Mohu změnit plán?', 'Kdykoli. Vyšší plán platí od zaplacení rozdílu, nižší od dalšího období.'],
     ['Jak se platí?', 'Převodem na účet podle objednávky – v bankovní aplikaci stačí naskenovat SEPA QR kód nebo zaplatit podle IBAN. Měsíční plán se platí předem na měsíc, roční na 12 měsíců. Po zaplacení vám pošlu licenční klíč e-mailem. Platba kartou přibude.'],
     ['Mohu od smlouvy odstoupit?', 'Spotřebitel může od smlouvy uzavřené na dálku odstoupit do 14 dnů bez udání důvodu. Pokud při objednávce požádá, abych začal dříve, zaplatí jen poměrnou část za již poskytnuté plnění a po úplném poskytnutí služby nebo zahájení dodávky digitálního obsahu právo na odstoupení zaniká. Podrobnosti jsou v obchodních podmínkách.'],
-    ['Co když se něco pokazí?', 'Jarvis se po každé aktualizaci sám zkontroluje a chybu zapíše. Napište mi a ozvu se v čase podle vašeho plánu; když to hoří, je tu Expresní pomoc do 2 hodin.']
+    ['Co když se něco pokazí?', 'Jarvis se po každé aktualizaci sám zkontroluje a chybu zapíše. Napište mi a ozvu se v čase podle vašeho plánu.']
   ]
 };

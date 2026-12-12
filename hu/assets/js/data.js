@@ -220,7 +220,8 @@ window.JARVIS_DATA = {
     { id: 'modul-siete', modul: 'siete', kategoria: 'rozsirenia', nazov: 'Közösségi média', mesacne: 15, ikona: 'chart',
       zaklad: 'Videóvágás a szöveg alapján – a törölt mondat eltűnik a videóból, kikerülnek az „öö”-k és a csend, szóról szóra feliratok a cég színeiben és formátum minden hálózatra',
       kratko: 'Minden cég Facebookja, Instagramja, LinkedInje és YouTube-ja külön – a jóváhagyott bejegyzéseket Jarvis magától közzéteszi a tervezett időben',
-      popis: 'Hosszú videóból rövid, feliratos klipek és bejegyzések, amelyeket Jarvis magától közzétesz a Facebookon, az Instagramon, a LinkedInen és a YouTube-on, minden cégnek külön – a tervet és a szövegeket az offline modell javasolja.' },
+      popis: 'Hosszú videóból rövid, feliratos klipek és bejegyzések, amelyeket Jarvis magától közzétesz a Facebookon, az Instagramon, a LinkedInen és a YouTube-on, minden cégnek külön – a tervet és a szövegeket az offline modell vagy egy csatlakoztatott AI-szolgáltatás javasolja.',
+      poznamka: 'A hálózatok összekapcsolásához saját, ingyenes Meta- és LinkedIn-fejlesztői alkalmazásra van szüksége (a LinkedIné céges oldalt igényel a LinkedInen), valamint a Jarvisban beállított Google-ra – az útmutató a Jarvisban található. Facebook: egy Ön által kezelt oldal; Instagram: az oldalhoz kapcsolt professzionális fiók; LinkedIn: egyelőre csak személyes profil, a bejelentkezés 60 napig érvényes; TikTok még nem. A bejegyzés akkor jelenik meg, ha a Jarvis a megadott időpontban fut.' },
 
     { id: 'appka', kategoria: 'sluzby', nazov: 'Testre szabott alkalmazás a Jarvisban', cena: 490, ikona: 'app',
       kratko: 'Kis alkalmazás pontosan az Ön üzletéhez – nyilvántartás, kalkulátor, űrlap.',
@@ -407,6 +408,6 @@ window.JARVIS_DATA = {
     ['Válthatok csomagot?', 'Bármikor. A magasabb csomag a különbözet kifizetésétől érvényes, az alacsonyabb a következő időszaktól.'],
     ['Hogyan lehet fizetni?', 'Átutalással a megrendelés szerinti számlára – a banki alkalmazásban elég beolvasni a SEPA QR-kódot, vagy fizethet az IBAN-nal. A havi csomagot előre kell fizetni egy hónapra, az évit 12 hónapra. A fizetés után e-mailben elküldöm a licenckulcsot. Kártyás fizetés is lesz majd.'],
     ['Elállhatok a szerződéstől?', 'A fogyasztó a távollévők között kötött szerződéstől 14 napon belül indoklás nélkül elállhat. Ha a megrendeléskor kéri, hogy korábban kezdjem meg, csak a már teljesített szolgáltatás arányos részét fizeti meg, a szolgáltatás teljes teljesítése, illetve a digitális tartalom szolgáltatásának megkezdése után pedig az elállási jog megszűnik. A részletek az általános szerződési feltételekben találhatók.'],
-    ['Mi van, ha valami elromlik?', 'A Jarvis minden frissítés után maga ellenőrzi magát, és a hibát feljegyzi. Írjon nekem, és a csomagjának megfelelő időn belül jelentkezem; ha ég a ház, ott van az Expressz segítség 2 órán belül.']
+    ['Mi van, ha valami elromlik?', 'A Jarvis minden frissítés után maga ellenőrzi magát, és a hibát feljegyzi. Írjon nekem, és a csomagjának megfelelő időn belül jelentkezem.']
   ]
 };

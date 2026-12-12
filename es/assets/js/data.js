@@ -220,7 +220,8 @@ window.JARVIS_DATA = {
     { id: 'modul-siete', modul: 'siete', kategoria: 'rozsirenia', nazov: 'Redes sociales', mesacne: 15, ikona: 'chart',
       zaklad: 'Montaje de vídeo según el texto – la frase borrada desaparece del vídeo, fuera los «eh» y los silencios, subtítulos palabra por palabra con los colores de la empresa y un formato para cada red',
       kratko: 'Facebook, Instagram, LinkedIn y YouTube de cada empresa por separado – Jarvis publica por sí mismo las publicaciones aprobadas a su hora',
-      popis: 'De un vídeo largo, clips cortos con subtítulos y publicaciones que Jarvis publica por sí mismo en Facebook, Instagram, LinkedIn y YouTube para cada empresa por separado – el modelo sin conexión propone el plan y los textos.' },
+      popis: 'De un vídeo largo, clips cortos con subtítulos y publicaciones que Jarvis publica por sí mismo en Facebook, Instagram, LinkedIn y YouTube para cada empresa por separado – el modelo sin conexión o un servicio de IA conectado propone el plan y los textos.',
+      poznamka: 'Para conectar las redes necesita sus propias aplicaciones de desarrollador gratuitas de Meta y LinkedIn (la de LinkedIn requiere una página de empresa en LinkedIn) y Google configurado en Jarvis – la guía está en Jarvis. Facebook: una página que usted administra; Instagram: una cuenta profesional vinculada a la página; LinkedIn: por ahora solo un perfil personal, el inicio de sesión dura 60 días; TikTok todavía no. Una publicación sale si Jarvis está en marcha a su hora.' },
 
     { id: 'appka', kategoria: 'sluzby', nazov: 'Aplicación a medida en Jarvis', cena: 490, ikona: 'app',
       kratko: 'Una pequeña aplicación hecha exactamente para su negocio: un registro, una calculadora, un formulario.',
@@ -407,6 +408,6 @@ window.JARVIS_DATA = {
     ['¿Puedo cambiar de plan?', 'Cuando quiera. Un plan superior se aplica desde que paga la diferencia; uno inferior, desde el periodo siguiente.'],
     ['¿Cómo se paga?', 'Por transferencia a la cuenta indicada en el pedido: escanee el código QR SEPA en la aplicación de su banco o pague con el IBAN. El plan mensual se paga por adelantado para un mes; el anual, para 12 meses. Después del pago le enviaré la clave de licencia por correo. El pago con tarjeta llegará pronto.'],
     ['¿Puedo desistir del contrato?', 'El consumidor puede desistir de un contrato celebrado a distancia en un plazo de 14 días sin indicar el motivo. Si al hacer el pedido solicita que empiece antes, paga solo la parte proporcional de lo ya prestado, y una vez prestado por completo el servicio o iniciado el suministro del contenido digital, el derecho de desistimiento se extingue. Los detalles están en las condiciones generales.'],
-    ['¿Y si algo falla?', 'Después de cada actualización, Jarvis se revisa solo y registra el error. Escríbame y le responderé en el plazo de su plan; si es urgente, tiene la Ayuda exprés en 2 horas.']
+    ['¿Y si algo falla?', 'Después de cada actualización, Jarvis se revisa solo y registra el error. Escríbame y le responderé en el plazo de su plan.']
   ]
 };
