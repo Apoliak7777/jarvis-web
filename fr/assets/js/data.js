@@ -40,7 +40,7 @@ window.JARVIS_DATA = {
     obchodApi: 'https://stiahnut.apoliak.sk/brana',
     verejnyKluc: '',           // Jarvis → Nastavenia → Generátor licencií → Cenník → Kopírovať verejný kľúč (PEM)
     adresaWebu: 'https://apoliak.com', // verejná adresa od 5. 12. 2026 (predtým jarvis.apoliak.sk – tú presmeruje VPS 301, r/ p/ m/ asistent.js a obchod.json tam ostávajú); zverejní nastroje/zverejni.mjs
-    podmienkyOd: '6. 12. 2026'
+    podmienkyOd: '12. 12. 2026'
   },
 
   plany: [
@@ -208,11 +208,12 @@ window.JARVIS_DATA = {
       popis: 'Vous insérez une seule ligne de code sur votre site (WordPress, Wix, Shoptet ou votre propre site) et une fenêtre aux couleurs de votre entreprise apparaît en bas à droite. C’est votre Jarvis qui répond aux visiteurs – uniquement à partir de ce que vous lui autorisez : services, prix, horaires d’ouverture et documents choisis dans Connaissances de l’entreprise. Lorsqu’il ne sait pas répondre ou que l’ordinateur est éteint, il propose un formulaire de contact et la demande arrive directement dans Clients. Les réponses passent par votre propre clé API ou par un modèle hors ligne, et vous voyez chaque question et chaque réponse dans Jarvis.' },
 
     /* Jarvis 3.151 (Alex 13. 11. 2026: „tie letenky to bude za nejaký príplatok … dobre naceň“): 50 € ročne ako Going Premium;
-       3.152 aj Wizz Air, ubytovanie na dni letu s cenou celej dovolenky a zájazdy */
+       3.179.84: ceny všetkých aeroliniek z Aviasales Data API cez Bránu – Ryanair, Wizz Air, Google a Invia automatické sťahovanie
+       v predávanom Jarvisovi zakazujú; ubytovanie a zájazdy sú odkazy, počasie z NASA POWER */
     { id: 'modul-letenky', modul: 'letenky', kategoria: 'rozsirenia', nazov: 'Vols + évasion', mesacne: 5, ikona: 'plane',
-      zaklad: 'les allers-retours Ryanair les moins chers depuis un aéroport – les dix destinations les moins chères.',
-      kratko: 'Des vols Ryanair et Wizz Air pas chers depuis quatre aéroports à la fois, l’hébergement pour les jours du vol, des séjours et une alerte de prix.',
-      popis: 'Vous indiquez la période, le nombre de nuits souhaité et le prix maximal – Jarvis parcourt les tarifs de Ryanair et de Wizz Air jour après jour sur chaque ligne au départ de Bratislava, Vienne, Košice et Budapest et affiche les allers-retours les moins chers avec les heures de départ. Pour les vols les moins chers, il trouve aussitôt un hébergement exactement pour ces dates – hôtels et appartements bien notés – et indique le prix de tout le séjour. Dans l’onglet Séjours, il trouve les séjours organisés les moins chers avec vol, hôtel et repas proposés par des agences de voyages slovaques et tchèques. Pour chaque destination : d’autres dates, la météo de ce mois-là et une photo du lieu. Une alerte de prix vérifie votre recherche toutes les 3 heures et vous prévient par une notification dès qu’un vol moins cher apparaît. La base dans chaque Jarvis : un aéroport et les dix destinations les moins chères.' },
+      zaklad: 'les allers-retours les moins chers de toutes les compagnies depuis un aéroport – les dix destinations les moins chères.',
+      kratko: 'Des vols pas chers de toutes les compagnies depuis quatre aéroports à la fois, d’autres dates, la météo et une alerte de prix.',
+      popis: 'Vous indiquez la période, le nombre de nuits souhaité et le prix maximal – Jarvis parcourt les tarifs de toutes les compagnies au départ de Bratislava, Vienne, Košice et Budapest et affiche les allers-retours les moins chers avec les heures de départ ainsi que les autres compagnies sur la même ligne. Les prix proviennent des recherches sur Aviasales des deux derniers jours et peuvent donc changer – Aviasales vous montre le prix exact et l’achat. Pour chaque destination, d’autres dates, la météo de ce mois, une photo du lieu et un lien vers un hébergement exactement pour les jours du vol ; Jarvis vous ouvre les séjours avec vol, hôtel et repas sur Invia.sk. L’alerte de prix vérifie votre recherche toutes les 3 heures et vous prévient par une notification lorsqu’un vol moins cher apparaît. Inclus dans chaque Jarvis : un aéroport et les dix destinations les moins chères.' },
 
     /* Jarvis 3.179.83 (Alex 11.–12. 12. 2026: „… a že by ten offline model vedel spravovať socialne siete daným firmám“, „nech to
        zarába“): Klipy na siete a zverejňovanie na siete každej firmy – 15 € ako Rezervácie online; AI strih ostáva v každom Jarvise */

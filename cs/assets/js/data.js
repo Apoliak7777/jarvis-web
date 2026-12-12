@@ -40,7 +40,7 @@ window.JARVIS_DATA = {
     obchodApi: 'https://stiahnut.apoliak.sk/brana',
     verejnyKluc: '',           // Jarvis → Nastavenia → Generátor licencií → Cenník → Kopírovať verejný kľúč (PEM)
     adresaWebu: 'https://apoliak.com', // verejná adresa od 5. 12. 2026 (predtým jarvis.apoliak.sk – tú presmeruje VPS 301, r/ p/ m/ asistent.js a obchod.json tam ostávajú); zverejní nastroje/zverejni.mjs
-    podmienkyOd: '6. 12. 2026'
+    podmienkyOd: '12. 12. 2026'
   },
 
   plany: [
@@ -208,11 +208,12 @@ window.JARVIS_DATA = {
       popis: 'Na svůj web vložíte jeden řádek kódu (WordPress, Wix, Shoptet i vlastní web) a vpravo dole se objeví okénko v barvě vaší firmy. Návštěvníkům odpovídá váš Jarvis – jen z toho, co mu povolíte: služby, ceny, otevírací doba a vybrané dokumenty z Firemních znalostí. Když si neví rady nebo je počítač vypnutý, nabídne kontaktní formulář a poptávka přijde rovnou do Klientů. Odpovědi jdou přes váš vlastní API klíč nebo offline model, každý dotaz a odpověď vidíte v Jarvisu.' },
 
     /* Jarvis 3.151 (Alex 13. 11. 2026: „tie letenky to bude za nejaký príplatok … dobre naceň“): 50 € ročne ako Going Premium;
-       3.152 aj Wizz Air, ubytovanie na dni letu s cenou celej dovolenky a zájazdy */
+       3.179.84: ceny všetkých aeroliniek z Aviasales Data API cez Bránu – Ryanair, Wizz Air, Google a Invia automatické sťahovanie
+       v predávanom Jarvisovi zakazujú; ubytovanie a zájazdy sú odkazy, počasie z NASA POWER */
     { id: 'modul-letenky', modul: 'letenky', kategoria: 'rozsirenia', nazov: 'Letenky + odpočinek', mesacne: 5, ikona: 'plane',
-      zaklad: 'nejlevnější zpáteční letenky Ryanairu z jednoho letiště – deset nejlevnějších destinací.',
-      kratko: 'Levné letenky Ryanair i Wizz Air ze čtyř letišť najednou, ubytování na dny letu, zájezdy a hlídač cen.',
-      popis: 'Zadáte období, kolik nocí chcete zůstat a nejvyšší cenu – Jarvis projde ceny Ryanairu a Wizz Air den po dni na každé trase z Bratislavy, Vídně, Košic i Budapešti a ukáže nejlevnější zpáteční letenky s časy odletu. K nejlevnějším letům hned najde ubytování přesně na ty dny – hotely i apartmány s dobrým hodnocením – a řekne, kolik stojí celá dovolená. V záložce Zájezdy najde nejlevnější zájezdy s letem, hotelem a stravou od slovenských a českých cestovních kanceláří. U každé destinace další termíny, počasí v tom měsíci a fotka místa. Hlídač cen projde vaše hledání každé 3 hodiny a ozve se upozorněním, když se objeví levnější let. Základ v každém Jarvisovi: jedno letiště a deset nejlevnějších destinací.' },
+      zaklad: 'nejlevnější zpáteční letenky všech leteckých společností z jednoho letiště – deset nejlevnějších destinací.',
+      kratko: 'Levné letenky všech leteckých společností ze čtyř letišť najednou, další termíny, počasí a hlídač cen.',
+      popis: 'Zadáte období, kolik nocí chcete zůstat a nejvyšší cenu – Jarvis projde ceny všech leteckých společností z Bratislavy, Vídně, Košic i Budapešti a ukáže nejlevnější zpáteční letenky s časy odletu i další letecké společnosti na stejné trase. Ceny pocházejí z vyhledávání na Aviasales za poslední dva dny, proto se mohou změnit – přesnou cenu a nákup vám ukáže Aviasales. U každé destinace další termíny, počasí v daném měsíci, fotka místa a odkaz na ubytování přesně na dny letu; zájezdy s letem, hotelem a stravou vám Jarvis otevře na Invia.sk. Hlídač cen projde vaše hledání každé 3 hodiny a ozve se upozorněním, když se objeví levnější let. Základ v každém Jarvisu: jedno letiště a deset nejlevnějších destinací.' },
 
     /* Jarvis 3.179.83 (Alex 11.–12. 12. 2026: „… a že by ten offline model vedel spravovať socialne siete daným firmám“, „nech to
        zarába“): Klipy na siete a zverejňovanie na siete každej firmy – 15 € ako Rezervácie online; AI strih ostáva v každom Jarvise */

@@ -40,7 +40,7 @@ window.JARVIS_DATA = {
     obchodApi: 'https://stiahnut.apoliak.sk/brana',
     verejnyKluc: '',           // Jarvis → Nastavenia → Generátor licencií → Cenník → Kopírovať verejný kľúč (PEM)
     adresaWebu: 'https://apoliak.com', // verejná adresa od 5. 12. 2026 (predtým jarvis.apoliak.sk – tú presmeruje VPS 301, r/ p/ m/ asistent.js a obchod.json tam ostávajú); zverejní nastroje/zverejni.mjs
-    podmienkyOd: '6. 12. 2026'
+    podmienkyOd: '12. 12. 2026'
   },
 
   plany: [
@@ -208,11 +208,12 @@ window.JARVIS_DATA = {
       popis: 'You insert one line of code into your website (WordPress, Wix, Shoptet or your own site) and a chat window in your company’s colour appears in the bottom right corner. Visitors are answered by your Jarvis – only from what you allow it: services, prices, opening hours and selected documents from Company knowledge. When it does not know the answer or your computer is off, it offers a contact form and the enquiry goes straight into Clients. Answers go through your own API key or an offline model, and you see every question and answer in Jarvis.' },
 
     /* Jarvis 3.151 (Alex 13. 11. 2026: „tie letenky to bude za nejaký príplatok … dobre naceň“): 50 € ročne ako Going Premium;
-       3.152 aj Wizz Air, ubytovanie na dni letu s cenou celej dovolenky a zájazdy */
+       3.179.84: ceny všetkých aeroliniek z Aviasales Data API cez Bránu – Ryanair, Wizz Air, Google a Invia automatické sťahovanie
+       v predávanom Jarvisovi zakazujú; ubytovanie a zájazdy sú odkazy, počasie z NASA POWER */
     { id: 'modul-letenky', modul: 'letenky', kategoria: 'rozsirenia', nazov: 'Flights + getaways', mesacne: 5, ikona: 'plane',
-      zaklad: 'the cheapest Ryanair return flights from one airport – the ten cheapest destinations.',
-      kratko: 'Cheap Ryanair and Wizz Air flights from four airports at once, accommodation on the days of the flight, package holidays and a price watcher.',
-      popis: 'You enter the period, how many nights you want to stay and the highest price – Jarvis goes through Ryanair and Wizz Air fares day by day on every route from Bratislava, Vienna, Košice and Budapest and shows the cheapest return flights with departure times. For the cheapest flights it finds accommodation on exactly those days – hotels and flats with a good rating – and tells you what the whole holiday costs. In the Package holidays tab it finds the cheapest package holidays with a flight, a hotel and meals from Slovak and Czech travel agencies. For every destination more dates, the weather that month and a photo of the place. The price watcher looks at your search every 3 hours and sends a notification when a cheaper flight appears. The basics in every Jarvis: one airport and the ten cheapest destinations.' },
+      zaklad: 'the cheapest return flights of all airlines from one airport – the ten cheapest destinations.',
+      kratko: 'Cheap flights of all airlines from four airports at once, more dates, the weather and a price watcher.',
+      popis: 'You enter the period, how many nights you want to stay and the highest price – Jarvis goes through the fares of all airlines from Bratislava, Vienna, Košice and Budapest and shows the cheapest return flights with departure times as well as the other airlines on the same route. The prices come from searches on Aviasales over the last two days, so they may change – Aviasales shows you the exact price and lets you buy. For every destination there are more dates, the weather in that month, a photo of the place and a link to accommodation for exactly the days of the flight; Jarvis opens package holidays with flight, hotel and meals for you on Invia.sk. The price watcher checks your search every 3 hours and lets you know with a notification when a cheaper flight appears. Included in every Jarvis: one airport and the ten cheapest destinations.' },
 
     /* Jarvis 3.179.83 (Alex 11.–12. 12. 2026: „… a že by ten offline model vedel spravovať socialne siete daným firmám“, „nech to
        zarába“): Klipy na siete a zverejňovanie na siete každej firmy – 15 € ako Rezervácie online; AI strih ostáva v každom Jarvise */

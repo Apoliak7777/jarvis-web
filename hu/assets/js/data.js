@@ -40,7 +40,7 @@ window.JARVIS_DATA = {
     obchodApi: 'https://stiahnut.apoliak.sk/brana',
     verejnyKluc: '',           // Jarvis → Nastavenia → Generátor licencií → Cenník → Kopírovať verejný kľúč (PEM)
     adresaWebu: 'https://apoliak.com', // verejná adresa od 5. 12. 2026 (predtým jarvis.apoliak.sk – tú presmeruje VPS 301, r/ p/ m/ asistent.js a obchod.json tam ostávajú); zverejní nastroje/zverejni.mjs
-    podmienkyOd: '6. 12. 2026'
+    podmienkyOd: '12. 12. 2026'
   },
 
   plany: [
@@ -208,11 +208,12 @@ window.JARVIS_DATA = {
       popis: 'A weboldalába egyetlen sor kódot illeszt be (WordPress, Wix, Shoptet vagy saját weboldal), és a jobb alsó sarokban megjelenik egy ablak a cége színében. A látogatóknak az Ön Jarvisa válaszol – csak abból, amit engedélyez neki: szolgáltatások, árak, nyitvatartás és kiválasztott dokumentumok a Céges tudásbázisból. Ha nem tudja a választ, vagy a számítógép ki van kapcsolva, kapcsolatfelvételi űrlapot kínál, és a megkeresés egyenesen az Ügyfelekbe kerül. A válaszok az Ön saját API-kulcsán vagy offline modellen keresztül készülnek, és minden kérdést és választ lát a Jarvisban.' },
 
     /* Jarvis 3.151 (Alex 13. 11. 2026: „tie letenky to bude za nejaký príplatok … dobre naceň“): 50 € ročne ako Going Premium;
-       3.152 aj Wizz Air, ubytovanie na dni letu s cenou celej dovolenky a zájazdy */
+       3.179.84: ceny všetkých aeroliniek z Aviasales Data API cez Bránu – Ryanair, Wizz Air, Google a Invia automatické sťahovanie
+       v predávanom Jarvisovi zakazujú; ubytovanie a zájazdy sú odkazy, počasie z NASA POWER */
     { id: 'modul-letenky', modul: 'letenky', kategoria: 'rozsirenia', nazov: 'Repülőjegyek + pihenés', mesacne: 5, ikona: 'plane',
-      zaklad: 'a legolcsóbb Ryanair retúrjegyek egy repülőtérről – a tíz legolcsóbb úti cél.',
-      kratko: 'Olcsó Ryanair és Wizz Air repülőjegyek négy repülőtérről egyszerre, szállás a repülés napjaira, utak és árfigyelő.',
-      popis: 'Megadja az időszakot, hány éjszakát szeretne maradni és a legmagasabb árat – Jarvis napról napra átnézi a Ryanair és a Wizz Air árait minden útvonalon Pozsonyból, Bécsből, Kassáról és Budapestről, és megmutatja a legolcsóbb retúrjegyeket indulási időkkel. A legolcsóbb járatokhoz rögtön szállást talál pontosan azokra a napokra – jó értékelésű szállodákat és apartmanokat –, és megmondja, mennyibe kerül a teljes nyaralás. Az Utak fülön megtalálja a legolcsóbb repülős utakat szállással és ellátással szlovák és cseh utazási irodáktól. Minden úti célnál további időpontok, az adott hónap időjárása és egy fotó a helyről. Az árfigyelő 3 óránként átnézi a keresését, és értesítéssel jelez, ha olcsóbb járat jelenik meg. Az alap minden Jarvisban: egy repülőtér és a tíz legolcsóbb úti cél.' },
+      zaklad: 'minden légitársaság legolcsóbb retúrjegyei egy repülőtérről – a tíz legolcsóbb úti cél.',
+      kratko: 'Minden légitársaság olcsó repülőjegyei négy repülőtérről egyszerre, további időpontok, időjárás és árfigyelő.',
+      popis: 'Megadja az időszakot, hány éjszakát szeretne maradni és a legmagasabb árat – Jarvis átnézi minden légitársaság árait Pozsonyból, Bécsből, Kassáról és Budapestről, és megmutatja a legolcsóbb retúrjegyeket az indulási időkkel, valamint ugyanazon útvonal további légitársaságait. Az árak az Aviasales utolsó két napos kereséseiből származnak, ezért változhatnak – a pontos árat és a vásárlást az Aviasales mutatja meg Önnek. Minden úti célnál további időpontok, az adott hónap időjárása, fotó a helyről és link a szálláshoz pontosan a repülés napjaira; a repülővel, szállással és ellátással járó szervezett utakat Jarvis megnyitja Önnek az Invia.sk-n. Az árfigyelő 3 óránként átnézi a keresését, és értesítéssel jelez, ha olcsóbb járat jelenik meg. Minden Jarvisban alapból: egy repülőtér és a tíz legolcsóbb úti cél.' },
 
     /* Jarvis 3.179.83 (Alex 11.–12. 12. 2026: „… a že by ten offline model vedel spravovať socialne siete daným firmám“, „nech to
        zarába“): Klipy na siete a zverejňovanie na siete každej firmy – 15 € ako Rezervácie online; AI strih ostáva v každom Jarvise */

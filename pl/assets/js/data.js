@@ -40,7 +40,7 @@ window.JARVIS_DATA = {
     obchodApi: 'https://stiahnut.apoliak.sk/brana',
     verejnyKluc: '',           // Jarvis → Nastavenia → Generátor licencií → Cenník → Kopírovať verejný kľúč (PEM)
     adresaWebu: 'https://apoliak.com', // verejná adresa od 5. 12. 2026 (predtým jarvis.apoliak.sk – tú presmeruje VPS 301, r/ p/ m/ asistent.js a obchod.json tam ostávajú); zverejní nastroje/zverejni.mjs
-    podmienkyOd: '6. 12. 2026'
+    podmienkyOd: '12. 12. 2026'
   },
 
   plany: [
@@ -208,11 +208,12 @@ window.JARVIS_DATA = {
       popis: 'Na swoją stronę wklejają Państwo jedną linijkę kodu (WordPress, Wix, Shoptet lub własna strona), a w prawym dolnym rogu pojawia się okienko w kolorze Państwa firmy. Odwiedzającym odpowiada Państwa Jarvis – wyłącznie na podstawie tego, na co mu Państwo pozwolą: usług, cen, godzin otwarcia i wybranych dokumentów z Wiedzy firmowej. Gdy nie wie, co odpowiedzieć, lub komputer jest wyłączony, proponuje formularz kontaktowy, a zapytanie trafia od razu do Klientów. Odpowiedzi idą przez Państwa własny klucz API lub model offline, a każde pytanie i odpowiedź widzą Państwo w Jarvisie.' },
 
     /* Jarvis 3.151 (Alex 13. 11. 2026: „tie letenky to bude za nejaký príplatok … dobre naceň“): 50 € ročne ako Going Premium;
-       3.152 aj Wizz Air, ubytovanie na dni letu s cenou celej dovolenky a zájazdy */
+       3.179.84: ceny všetkých aeroliniek z Aviasales Data API cez Bránu – Ryanair, Wizz Air, Google a Invia automatické sťahovanie
+       v predávanom Jarvisovi zakazujú; ubytovanie a zájazdy sú odkazy, počasie z NASA POWER */
     { id: 'modul-letenky', modul: 'letenky', kategoria: 'rozsirenia', nazov: 'Bilety lotnicze + wypoczynek', mesacne: 5, ikona: 'plane',
-      zaklad: 'najtańsze bilety Ryanair w obie strony z jednego lotniska – dziesięć najtańszych kierunków.',
-      kratko: 'Tanie bilety Ryanair i Wizz Air z czterech lotnisk naraz, zakwaterowanie na dni lotu, wycieczki i strażnik cen.',
-      popis: 'Podają Państwo okres, ile nocy chcą Państwo zostać i najwyższą cenę – Jarvis przejrzy ceny Ryanaira i Wizz Air dzień po dniu na każdej trasie z Bratysławy, Wiednia, Koszyc i Budapesztu i pokaże najtańsze bilety w obie strony z godzinami wylotu. Do najtańszych lotów od razu znajdzie zakwaterowanie dokładnie na te dni – hotele i apartamenty z dobrą oceną – i powie, ile kosztuje cały urlop. W zakładce Wycieczki znajdzie najtańsze wycieczki z lotem, hotelem i wyżywieniem od słowackich i czeskich biur podróży. Przy każdym kierunku inne terminy, pogoda w tym miesiącu i zdjęcie miejsca. Strażnik cen sprawdza Państwa wyszukiwanie co 3 godziny i odezwie się powiadomieniem, gdy pojawi się tańszy lot. Podstawa w każdym Jarvisie: jedno lotnisko i dziesięć najtańszych kierunków.' },
+      zaklad: 'najtańsze bilety w obie strony wszystkich linii lotniczych z jednego lotniska – dziesięć najtańszych kierunków.',
+      kratko: 'Tanie bilety wszystkich linii lotniczych z czterech lotnisk naraz, kolejne terminy, pogoda i strażnik cen.',
+      popis: 'Podają Państwo okres, ile nocy chcą Państwo zostać i najwyższą cenę – Jarvis przejrzy ceny wszystkich linii lotniczych z Bratysławy, Wiednia, Koszyc i Budapesztu i pokaże najtańsze bilety w obie strony z godzinami wylotu oraz inne linie lotnicze na tej samej trasie. Ceny pochodzą z wyszukiwań na Aviasales z ostatnich dwóch dni, dlatego mogą się zmienić – dokładną cenę i zakup pokaże Państwu Aviasales. Przy każdym kierunku kolejne terminy, pogoda w danym miesiącu, zdjęcie miejsca i link do zakwaterowania dokładnie na dni lotu; wycieczki z lotem, hotelem i wyżywieniem Jarvis otworzy Państwu na Invia.sk. Strażnik cen sprawdza Państwa wyszukiwanie co 3 godziny i odezwie się powiadomieniem, gdy pojawi się tańszy lot. W podstawie w każdym Jarvisie: jedno lotnisko i dziesięć najtańszych kierunków.' },
 
     /* Jarvis 3.179.83 (Alex 11.–12. 12. 2026: „… a že by ten offline model vedel spravovať socialne siete daným firmám“, „nech to
        zarába“): Klipy na siete a zverejňovanie na siete každej firmy – 15 € ako Rezervácie online; AI strih ostáva v každom Jarvise */

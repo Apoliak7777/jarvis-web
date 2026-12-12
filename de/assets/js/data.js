@@ -40,7 +40,7 @@ window.JARVIS_DATA = {
     obchodApi: 'https://stiahnut.apoliak.sk/brana',
     verejnyKluc: '',           // Jarvis → Nastavenia → Generátor licencií → Cenník → Kopírovať verejný kľúč (PEM)
     adresaWebu: 'https://apoliak.com', // verejná adresa od 5. 12. 2026 (predtým jarvis.apoliak.sk – tú presmeruje VPS 301, r/ p/ m/ asistent.js a obchod.json tam ostávajú); zverejní nastroje/zverejni.mjs
-    podmienkyOd: '6. 12. 2026'
+    podmienkyOd: '12. 12. 2026'
   },
 
   plany: [
@@ -208,11 +208,12 @@ window.JARVIS_DATA = {
       popis: 'Sie fügen in Ihre Website eine Zeile Code ein (WordPress, Wix, Shoptet oder eine eigene Website), und unten rechts erscheint ein Fenster in der Farbe Ihrer Firma. Den Besuchern antwortet Ihr Jarvis – nur aus dem, was Sie ihm erlauben: Leistungen, Preise, Öffnungszeiten und ausgewählte Dokumente aus Firmenwissen. Wenn er nicht weiterweiß oder der Computer ausgeschaltet ist, bietet er ein Kontaktformular an, und die Anfrage landet direkt in Kunden. Die Antworten laufen über Ihren eigenen API-Schlüssel oder ein Offline-Modell, jede Frage und Antwort sehen Sie in Jarvis.' },
 
     /* Jarvis 3.151 (Alex 13. 11. 2026: „tie letenky to bude za nejaký príplatok … dobre naceň“): 50 € ročne ako Going Premium;
-       3.152 aj Wizz Air, ubytovanie na dni letu s cenou celej dovolenky a zájazdy */
+       3.179.84: ceny všetkých aeroliniek z Aviasales Data API cez Bránu – Ryanair, Wizz Air, Google a Invia automatické sťahovanie
+       v predávanom Jarvisovi zakazujú; ubytovanie a zájazdy sú odkazy, počasie z NASA POWER */
     { id: 'modul-letenky', modul: 'letenky', kategoria: 'rozsirenia', nazov: 'Flüge + Erholung', mesacne: 5, ikona: 'plane',
-      zaklad: 'die günstigsten Ryanair-Hin- und Rückflüge ab einem Flughafen – die zehn günstigsten Ziele.',
-      kratko: 'Günstige Flüge von Ryanair und Wizz Air ab vier Flughäfen auf einmal, Unterkunft für die Flugtage, Pauschalreisen und ein Preiswächter.',
-      popis: 'Sie geben den Zeitraum ein, wie viele Nächte Sie bleiben wollen und den Höchstpreis – Jarvis geht die Preise von Ryanair und Wizz Air Tag für Tag auf jeder Strecke ab Bratislava, Wien, Košice und Budapest durch und zeigt die günstigsten Hin- und Rückflüge mit Abflugzeiten. Zu den günstigsten Flügen findet es gleich eine Unterkunft genau für diese Tage – Hotels und Apartments mit guter Bewertung – und sagt, was der ganze Urlaub kostet. Im Tab Pauschalreisen findet es die günstigsten Pauschalreisen mit Flug, Hotel und Verpflegung von slowakischen und tschechischen Reisebüros. Zu jedem Ziel weitere Termine, das Wetter in dem Monat und ein Foto des Ortes. Der Preiswächter schaut Ihre Suche alle 3 Stunden an und meldet sich mit einer Benachrichtigung, wenn ein günstigerer Flug auftaucht. Die Grundversion in jedem Jarvis: ein Flughafen und die zehn günstigsten Ziele.' },
+      zaklad: 'die günstigsten Hin- und Rückflüge aller Fluglinien ab einem Flughafen – die zehn günstigsten Ziele.',
+      kratko: 'Günstige Flüge aller Fluglinien ab vier Flughäfen auf einmal, weitere Termine, das Wetter und ein Preiswächter.',
+      popis: 'Sie geben den Zeitraum ein, wie viele Nächte Sie bleiben wollen und den Höchstpreis – Jarvis geht die Preise aller Fluglinien ab Bratislava, Wien, Košice und Budapest durch und zeigt die günstigsten Hin- und Rückflüge mit Abflugzeiten und die weiteren Fluglinien derselben Strecke. Die Preise stammen aus Suchen auf Aviasales der letzten zwei Tage und können sich deshalb ändern – den genauen Preis und den Kauf zeigt Ihnen Aviasales. Bei jedem Ziel weitere Termine, das Wetter in dem Monat, ein Foto des Ortes und ein Link zur Unterkunft genau für die Tage des Fluges; Pauschalreisen mit Flug, Hotel und Verpflegung öffnet Ihnen Jarvis auf Invia.sk. Der Preiswächter prüft Ihre Suche alle 3 Stunden und meldet sich mit einer Benachrichtigung, wenn ein günstigerer Flug erscheint. In jedem Jarvis enthalten: ein Flughafen und die zehn günstigsten Ziele.' },
 
     /* Jarvis 3.179.83 (Alex 11.–12. 12. 2026: „… a že by ten offline model vedel spravovať socialne siete daným firmám“, „nech to
        zarába“): Klipy na siete a zverejňovanie na siete každej firmy – 15 € ako Rezervácie online; AI strih ostáva v každom Jarvise */
