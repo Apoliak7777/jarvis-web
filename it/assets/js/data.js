@@ -214,6 +214,13 @@ window.JARVIS_DATA = {
       kratko: 'Voli economici Ryanair e Wizz Air da quattro aeroporti insieme, alloggio per i giorni del volo, pacchetti vacanza e un monitor dei prezzi.',
       popis: 'Inserisce il periodo, quante notti vuole restare e il prezzo massimo – Jarvis scorre i prezzi di Ryanair e Wizz Air giorno per giorno su ogni rotta da Bratislava, Vienna, Košice e Budapest e Le mostra i voli di andata e ritorno più economici con gli orari di partenza. Per i voli più economici trova subito un alloggio proprio per quei giorni – hotel e appartamenti ben valutati – e Le dice quanto costa l’intera vacanza. Nella scheda Pacchetti vacanza trova i pacchetti più economici con volo, hotel e pasti di agenzie slovacche e ceche. Per ogni destinazione altre date, il meteo di quel mese e una foto del luogo. Il monitor dei prezzi controlla la Sua ricerca ogni 3 ore e La avvisa con una notifica quando compare un volo più economico. La base in ogni Jarvis: un aeroporto e le dieci destinazioni più economiche.' },
 
+    /* Jarvis 3.179.83 (Alex 11.–12. 12. 2026: „… a že by ten offline model vedel spravovať socialne siete daným firmám“, „nech to
+       zarába“): Klipy na siete a zverejňovanie na siete každej firmy – 15 € ako Rezervácie online; AI strih ostáva v každom Jarvise */
+    { id: 'modul-siete', modul: 'siete', kategoria: 'rozsirenia', nazov: 'Social network', mesacne: 15, ikona: 'chart',
+      zaklad: 'Montaggio video in base al testo – la frase cancellata sparisce dal video, via gli «ehm» e i silenzi, sottotitoli parola per parola nei colori dell’azienda e un formato per ogni rete',
+      kratko: 'Facebook, Instagram, LinkedIn e YouTube di ogni azienda separatamente – i post approvati li pubblica Jarvis da solo all’ora prevista',
+      popis: 'Da un video lungo clip brevi con sottotitoli e post che Jarvis pubblica da solo su Facebook, Instagram, LinkedIn e YouTube per ogni azienda separatamente – il piano e i testi li propone il modello offline.' },
+
     { id: 'appka', kategoria: 'sluzby', nazov: 'App su misura in Jarvis', cena: 490, ikona: 'app',
       kratko: 'Una piccola app pensata per la Sua attività: registro, calcolatrice, modulo.',
       popis: 'Programmo l’app che manca nella Sua attività e la aggiungo a Jarvis: un registro (ad es. di commesse, auto, verifiche), un calcolatore di prezzi, un modulo d’ordine o una panoramica. Il prezzo vale per una piccola app; per una più grande ci accorderemo in anticipo.' },

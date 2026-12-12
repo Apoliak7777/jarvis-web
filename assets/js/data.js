@@ -214,6 +214,13 @@ window.JARVIS_DATA = {
       kratko: 'Lacné letenky Ryanair aj Wizz Air zo štyroch letísk naraz, ubytovanie na dni letu, zájazdy a strážca cien.',
       popis: 'Zadáte obdobie, koľko nocí chcete ostať a najvyššiu cenu – Jarvis prehľadá ceny Ryanairu a Wizz Air deň po dni na každej trase z Bratislavy, Viedne, Košíc aj Budapešti a ukáže najlacnejšie spiatočné letenky s časmi odletu. K najlacnejším letom hneď nájde ubytovanie presne na tie dni – hotely aj apartmány s dobrým hodnotením – a povie, koľko stojí celá dovolenka. V záložke Zájazdy nájde najlacnejšie zájazdy s letom, hotelom a stravou od slovenských a českých cestovných kancelárií. Pri každej destinácii ďalšie termíny, počasie v tom mesiaci a fotka miesta. Strážca cien pozrie vaše hľadanie každé 3 hodiny a ozve sa upozornením, keď sa objaví lacnejší let. Základ v každom Jarvisovi: jedno letisko a desať najlacnejších destinácií.' },
 
+    /* Jarvis 3.179.83 (Alex 11.–12. 12. 2026: „… a že by ten offline model vedel spravovať socialne siete daným firmám“, „nech to
+       zarába“): Klipy na siete a zverejňovanie na siete každej firmy – 15 € ako Rezervácie online; AI strih ostáva v každom Jarvise */
+    { id: 'modul-siete', modul: 'siete', kategoria: 'rozsirenia', nazov: 'Sociálne siete', mesacne: 15, ikona: 'chart',
+      zaklad: 'Strih videa podľa textu – zmazaná veta zmizne z videa, preč „ehm“ a ticho, titulky slovo po slove vo farbách firmy a formát pre každú sieť',
+      kratko: 'Facebook, Instagram, LinkedIn a YouTube každej firmy zvlášť – schválené príspevky Jarvis zverejní sám v ich čas',
+      popis: 'Z dlhého videa krátke klipy s titulkami a príspevky, ktoré Jarvis sám zverejní na Facebooku, Instagrame, LinkedIne a YouTube každej firme zvlášť – plán a texty navrhne offline model.' },
+
     { id: 'appka', kategoria: 'sluzby', nazov: 'Appka na mieru v Jarvisovi', cena: 490, ikona: 'app',
       kratko: 'Malá appka presne pre váš biznis – evidencia, kalkulačka, formulár.',
       popis: 'Naprogramujem appku, ktorá vo vašom biznise chýba, a pridám ju do Jarvisa: evidencia (napr. zákaziek, áut, revízií), kalkulačka cien, objednávkový formulár či prehľad. Cena platí pre malú appku; väčšiu dohodneme vopred.' },

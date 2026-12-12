@@ -214,6 +214,13 @@ window.JARVIS_DATA = {
       kratko: 'Des vols Ryanair et Wizz Air pas chers depuis quatre aéroports à la fois, l’hébergement pour les jours du vol, des séjours et une alerte de prix.',
       popis: 'Vous indiquez la période, le nombre de nuits souhaité et le prix maximal – Jarvis parcourt les tarifs de Ryanair et de Wizz Air jour après jour sur chaque ligne au départ de Bratislava, Vienne, Košice et Budapest et affiche les allers-retours les moins chers avec les heures de départ. Pour les vols les moins chers, il trouve aussitôt un hébergement exactement pour ces dates – hôtels et appartements bien notés – et indique le prix de tout le séjour. Dans l’onglet Séjours, il trouve les séjours organisés les moins chers avec vol, hôtel et repas proposés par des agences de voyages slovaques et tchèques. Pour chaque destination : d’autres dates, la météo de ce mois-là et une photo du lieu. Une alerte de prix vérifie votre recherche toutes les 3 heures et vous prévient par une notification dès qu’un vol moins cher apparaît. La base dans chaque Jarvis : un aéroport et les dix destinations les moins chères.' },
 
+    /* Jarvis 3.179.83 (Alex 11.–12. 12. 2026: „… a že by ten offline model vedel spravovať socialne siete daným firmám“, „nech to
+       zarába“): Klipy na siete a zverejňovanie na siete každej firmy – 15 € ako Rezervácie online; AI strih ostáva v každom Jarvise */
+    { id: 'modul-siete', modul: 'siete', kategoria: 'rozsirenia', nazov: 'Réseaux sociaux', mesacne: 15, ikona: 'chart',
+      zaklad: 'Montage vidéo d’après le texte – une phrase supprimée disparaît de la vidéo, fini les «euh» et les silences, sous-titres mot par mot aux couleurs de l’entreprise et un format pour chaque réseau',
+      kratko: 'Facebook, Instagram, LinkedIn et YouTube de chaque entreprise séparément – Jarvis publie lui-même les publications approuvées à l’heure prévue',
+      popis: 'D’une longue vidéo, de courts clips sous-titrés et des publications que Jarvis publie lui-même sur Facebook, Instagram, LinkedIn et YouTube pour chaque entreprise séparément – le modèle hors ligne propose le planning et les textes.' },
+
     { id: 'appka', kategoria: 'sluzby', nazov: 'Appli sur mesure dans Jarvis', cena: 490, ikona: 'app',
       kratko: 'Une petite appli faite exactement pour votre activité – registre, calculatrice, formulaire.',
       popis: 'Je programme l’appli qui manque à votre activité et je l’ajoute à Jarvis : un registre (p. ex. des affaires, des véhicules, des contrôles), un calculateur de prix, un formulaire de commande ou un tableau de synthèse. Le prix s’entend pour une petite appli ; pour une plus grande, nous convenons du prix à l’avance.' },

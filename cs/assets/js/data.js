@@ -214,6 +214,13 @@ window.JARVIS_DATA = {
       kratko: 'Levné letenky Ryanair i Wizz Air ze čtyř letišť najednou, ubytování na dny letu, zájezdy a hlídač cen.',
       popis: 'Zadáte období, kolik nocí chcete zůstat a nejvyšší cenu – Jarvis projde ceny Ryanairu a Wizz Air den po dni na každé trase z Bratislavy, Vídně, Košic i Budapešti a ukáže nejlevnější zpáteční letenky s časy odletu. K nejlevnějším letům hned najde ubytování přesně na ty dny – hotely i apartmány s dobrým hodnocením – a řekne, kolik stojí celá dovolená. V záložce Zájezdy najde nejlevnější zájezdy s letem, hotelem a stravou od slovenských a českých cestovních kanceláří. U každé destinace další termíny, počasí v tom měsíci a fotka místa. Hlídač cen projde vaše hledání každé 3 hodiny a ozve se upozorněním, když se objeví levnější let. Základ v každém Jarvisovi: jedno letiště a deset nejlevnějších destinací.' },
 
+    /* Jarvis 3.179.83 (Alex 11.–12. 12. 2026: „… a že by ten offline model vedel spravovať socialne siete daným firmám“, „nech to
+       zarába“): Klipy na siete a zverejňovanie na siete každej firmy – 15 € ako Rezervácie online; AI strih ostáva v každom Jarvise */
+    { id: 'modul-siete', modul: 'siete', kategoria: 'rozsirenia', nazov: 'Sociální sítě', mesacne: 15, ikona: 'chart',
+      zaklad: 'Střih videa podle textu – smazaná věta zmizí z videa, pryč „ehm“ a ticho, titulky slovo po slově v barvách firmy a formát pro každou síť',
+      kratko: 'Facebook, Instagram, LinkedIn a YouTube každé firmy zvlášť – schválené příspěvky Jarvis zveřejní sám v jejich čas',
+      popis: 'Z dlouhého videa krátké klipy s titulky a příspěvky, které Jarvis sám zveřejní na Facebooku, Instagramu, LinkedInu a YouTube každé firmě zvlášť – plán a texty navrhne offline model.' },
+
     { id: 'appka', kategoria: 'sluzby', nazov: 'Aplikace na míru v Jarvisu', cena: 490, ikona: 'app',
       kratko: 'Malá aplikace přesně pro váš byznys – evidence, kalkulačka, formulář.',
       popis: 'Naprogramuji aplikaci, která ve vašem byznysu chybí, a přidám ji do Jarvise: evidence (např. zakázek, aut, revizí), kalkulačka cen, objednávkový formulář či přehled. Cena platí pro malou aplikaci; větší domluvíme předem.' },

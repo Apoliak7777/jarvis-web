@@ -214,6 +214,13 @@ window.JARVIS_DATA = {
       kratko: 'Tanie bilety Ryanair i Wizz Air z czterech lotnisk naraz, zakwaterowanie na dni lotu, wycieczki i strażnik cen.',
       popis: 'Podają Państwo okres, ile nocy chcą Państwo zostać i najwyższą cenę – Jarvis przejrzy ceny Ryanaira i Wizz Air dzień po dniu na każdej trasie z Bratysławy, Wiednia, Koszyc i Budapesztu i pokaże najtańsze bilety w obie strony z godzinami wylotu. Do najtańszych lotów od razu znajdzie zakwaterowanie dokładnie na te dni – hotele i apartamenty z dobrą oceną – i powie, ile kosztuje cały urlop. W zakładce Wycieczki znajdzie najtańsze wycieczki z lotem, hotelem i wyżywieniem od słowackich i czeskich biur podróży. Przy każdym kierunku inne terminy, pogoda w tym miesiącu i zdjęcie miejsca. Strażnik cen sprawdza Państwa wyszukiwanie co 3 godziny i odezwie się powiadomieniem, gdy pojawi się tańszy lot. Podstawa w każdym Jarvisie: jedno lotnisko i dziesięć najtańszych kierunków.' },
 
+    /* Jarvis 3.179.83 (Alex 11.–12. 12. 2026: „… a že by ten offline model vedel spravovať socialne siete daným firmám“, „nech to
+       zarába“): Klipy na siete a zverejňovanie na siete každej firmy – 15 € ako Rezervácie online; AI strih ostáva v každom Jarvise */
+    { id: 'modul-siete', modul: 'siete', kategoria: 'rozsirenia', nazov: 'Media społecznościowe', mesacne: 15, ikona: 'chart',
+      zaklad: 'Montaż wideo według tekstu – usunięte zdanie znika z wideo, bez „yyy” i ciszy, napisy słowo po słowie w kolorach firmy i format dla każdej sieci',
+      kratko: 'Facebook, Instagram, LinkedIn i YouTube każdej firmy osobno – zatwierdzone posty Jarvis sam opublikuje o zaplanowanej porze',
+      popis: 'Z długiego wideo krótkie klipy z napisami i posty, które Jarvis sam opublikuje na Facebooku, Instagramie, LinkedInie i YouTube każdej firmie osobno – plan i teksty zaproponuje model offline.' },
+
     { id: 'appka', kategoria: 'sluzby', nazov: 'Aplikacja na zamówienie w Jarvisie', cena: 490, ikona: 'app',
       kratko: 'Mała aplikacja dokładnie dla Państwa biznesu – ewidencja, kalkulator, formularz.',
       popis: 'Zaprogramuję aplikację, której brakuje w Państwa biznesie, i dodam ją do Jarvisa: ewidencję (np. zleceń, samochodów, przeglądów), kalkulator cen, formularz zamówienia lub zestawienie. Cena dotyczy małej aplikacji; większą uzgodnimy z góry.' },

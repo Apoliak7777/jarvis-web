@@ -214,6 +214,13 @@ window.JARVIS_DATA = {
       kratko: 'Olcsó Ryanair és Wizz Air repülőjegyek négy repülőtérről egyszerre, szállás a repülés napjaira, utak és árfigyelő.',
       popis: 'Megadja az időszakot, hány éjszakát szeretne maradni és a legmagasabb árat – Jarvis napról napra átnézi a Ryanair és a Wizz Air árait minden útvonalon Pozsonyból, Bécsből, Kassáról és Budapestről, és megmutatja a legolcsóbb retúrjegyeket indulási időkkel. A legolcsóbb járatokhoz rögtön szállást talál pontosan azokra a napokra – jó értékelésű szállodákat és apartmanokat –, és megmondja, mennyibe kerül a teljes nyaralás. Az Utak fülön megtalálja a legolcsóbb repülős utakat szállással és ellátással szlovák és cseh utazási irodáktól. Minden úti célnál további időpontok, az adott hónap időjárása és egy fotó a helyről. Az árfigyelő 3 óránként átnézi a keresését, és értesítéssel jelez, ha olcsóbb járat jelenik meg. Az alap minden Jarvisban: egy repülőtér és a tíz legolcsóbb úti cél.' },
 
+    /* Jarvis 3.179.83 (Alex 11.–12. 12. 2026: „… a že by ten offline model vedel spravovať socialne siete daným firmám“, „nech to
+       zarába“): Klipy na siete a zverejňovanie na siete každej firmy – 15 € ako Rezervácie online; AI strih ostáva v každom Jarvise */
+    { id: 'modul-siete', modul: 'siete', kategoria: 'rozsirenia', nazov: 'Közösségi média', mesacne: 15, ikona: 'chart',
+      zaklad: 'Videóvágás a szöveg alapján – a törölt mondat eltűnik a videóból, kikerülnek az „öö”-k és a csend, szóról szóra feliratok a cég színeiben és formátum minden hálózatra',
+      kratko: 'Minden cég Facebookja, Instagramja, LinkedInje és YouTube-ja külön – a jóváhagyott bejegyzéseket Jarvis magától közzéteszi a tervezett időben',
+      popis: 'Hosszú videóból rövid, feliratos klipek és bejegyzések, amelyeket Jarvis magától közzétesz a Facebookon, az Instagramon, a LinkedInen és a YouTube-on, minden cégnek külön – a tervet és a szövegeket az offline modell javasolja.' },
+
     { id: 'appka', kategoria: 'sluzby', nazov: 'Testre szabott alkalmazás a Jarvisban', cena: 490, ikona: 'app',
       kratko: 'Kis alkalmazás pontosan az Ön üzletéhez – nyilvántartás, kalkulátor, űrlap.',
       popis: 'Megprogramozom azt az alkalmazást, amely az Ön üzletéből hiányzik, és hozzáadom a Jarvishoz: nyilvántartás (pl. megrendelések, autók, felülvizsgálatok), árkalkulátor, megrendelési űrlap vagy áttekintés. Az ár kis alkalmazásra érvényes; a nagyobbat előre megbeszéljük.' },
