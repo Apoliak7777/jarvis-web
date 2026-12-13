@@ -40,7 +40,7 @@ window.JARVIS_DATA = {
     obchodApi: 'https://stiahnut.apoliak.sk/brana',
     verejnyKluc: '',           // Jarvis → Nastavenia → Generátor licencií → Cenník → Kopírovať verejný kľúč (PEM)
     adresaWebu: 'https://apoliak.com', // verejná adresa od 5. 12. 2026 (predtým jarvis.apoliak.sk – tú presmeruje VPS 301, r/ p/ m/ asistent.js a obchod.json tam ostávajú); zverejní nastroje/zverejni.mjs
-    podmienkyOd: '12. 12. 2026'
+    podmienkyOd: '13. 12. 2026'
   },
 
   plany: [
@@ -107,8 +107,8 @@ window.JARVIS_DATA = {
       popis: 'A Jarvis iPhone-on és Androidon: csevegés, posta, feladatok, napi áttekintés, igen/nem jóváhagyás és értesítések. A kapcsolat az Ön telefonja és számítógépe közötti privát, titkosított hálózaton keresztül megy – az internetről senki nem látja. A telefonról megadott feladat akkor is végigfut a számítógépen, ha lezárja a telefont.',
       poznamka: 'A Business és a Pro csomagban a beállítás az árban van. A számítógépnek be kell lennie kapcsolva.' },
     { id: 'offline-ai', kategoria: 'doplnky', nazov: 'Saját offline AI-modell', cena: 149, ikona: 'chip', vCene: ['pro'],
-      kratko: 'AI, amely csak az Ön számítógépén fut. Semmi nem kerül ki az internetre.',
-      popis: 'Telepítek és finomhangolok egy nyelvi modellt, amely közvetlenül az Ön videokártyáján fut. A Jarvis érzékeny dolgokra (levelezés, szerződések, a cég számai) és tartalékként használja, ha nincs internet vagy előfizetés. A megrendelés előtt ellenőrzöm, hogy a számítógépe bírja-e.',
+      kratko: 'AI, amely csak az Ön számítógépén fut. Amit ír neki, ott is marad.',
+      popis: 'Telepítek és finomhangolok egy nyelvi modellt, amely közvetlenül az Ön videokártyáján fut. A Jarvis érzékeny dolgokra (levelezés, szerződések, a cég számai) és tartalékként használja, ha nincs internet vagy előfizetés. Az internetre csak azok a szavak mennek ki, amelyekre a weben keres. A megrendelés előtt ellenőrzöm, hogy a számítógépe bírja-e.',
       poznamka: 'Ajánlott: 12 GB memóriás NVIDIA videokártya vagy 32 GB RAM. A Pro csomagban az árban van.' },
     { id: 'obchodnik', kategoria: 'doplnky', nazov: 'Testre szabott Kereskedő', cena: 149, ikona: 'deal',
       kratko: 'Érdeklődők a postafiókokból, az Ön stílusában megírt válaszok és fizetési emlékeztetők.',
@@ -160,7 +160,7 @@ window.JARVIS_DATA = {
     { id: 'modul-sukromie', modul: 'sukromie', kategoria: 'rozsirenia', nazov: 'Privát mód', mesacne: 9, ikona: 'lock',
       zaklad: 'a Jarvis összes adatának mentése egy kattintással mappába, USB-re vagy NAS-ra.',
       kratko: 'A posta és az ügyfelek csak offline AI-n keresztül, napló és mentések a céges lemezre.',
-      popis: 'Érzékeny adatokkal dolgozó cégeknek: a levelezés, az ügyfelek és a szerződések kizárólag az Ön számítógépén lévő AI-modellhez kerülnek, soha nem a felhőbe. A napló megmutatja, ki mit csinált, az adatok pedig minden nap titkosítva mentődnek a céges lemezre vagy NAS-ra. Offline AI-modellt igényel.' },
+      popis: 'Érzékeny adatokkal dolgozó cégeknek: a levelezés, az ügyfelek és a szerződések kizárólag az Ön számítógépén lévő AI-modellhez kerülnek, soha nem a felhőbe. Ha ez az AI keresni akar valamit az interneten, előbb megkérdezi, és megmutatja pontosan azokat a szavakat, amelyek kimennének. A napló megmutatja, ki mit csinált, az adatok pedig minden nap titkosítva mentődnek a céges lemezre vagy NAS-ra. Offline AI-modellt igényel.' },
     { id: 'modul-recenzie', modul: 'recenzie', kategoria: 'rozsirenia', nazov: 'Értékelések és hírnév', mesacne: 5, ikona: 'star',
       zaklad: 'link és QR-kód a Google-értékeléshez, kézzel hozzáadott értékelések, válaszjavaslat rájuk és értékeléskérés e-mailben.',
       kratko: 'A Google-értékelések figyelése és válaszok az Ön stílusában, NFC-kártyák új értékelésekhez.',
@@ -399,7 +399,7 @@ window.JARVIS_DATA = {
     ['Pontosan mit kapok a telepítésért?', 'A munkájához telepített és beállított Jarvist: csatlakoztatott AI-fiókokat, levelezést, naptárt és WhatsAppot, beállított cégeket, árakat és válaszstílust, a névjegyek importálását, 60 perc betanítást és 14 nap elsőbbségi segítséget. A telepítés igény szerinti, és egyszer kell fizetni – 99 €. A Jarvist ingyen le is töltheti és telepítheti saját maga.'],
     ['Miért kell havonta fizetni?', 'A havi csomag a Jarvis használati licence és a róla való gondoskodás: folyamatos frissítések és új funkciók, javítások, ellenőrzés minden új verzió után, valamint a csomagnak megfelelő támogatás. Éves fizetéssel 12 hónapot fizet 10 hónap áráért.'],
     ['Mi történik, ha nem fizetek tovább?', 'A licenc a kifizetett időszak utolsó napjáig érvényes. Utána 14 napja van a megújításra, mielőtt a Jarvis zárolódik. Az adatai az Ön számítógépén maradnak, és bármikor kiexportálhatja őket.'],
-    ['Hol vannak az adataim, és ki látja őket?', 'Minden az Ön számítógépén van. A jelszavakat a Windows titkosítja, és az AI soha nem kapja meg őket. A szöveg, amelyet beír, csak az Ön által választott AI-szolgáltatásnak megy el – offline modell esetén sehová sem kerül ki. Én eladóként nem férek hozzá az adataihoz; távsegítségnél is csak a kapcsolat idejére, amelyet Ön maga engedélyez, és bármikor megszakíthat.'],
+    ['Hol vannak az adataim, és ki látja őket?', 'Minden az Ön számítógépén van. A jelszavakat a Windows titkosítja, és az AI soha nem kapja meg őket. A szöveg, amelyet beír, csak az Ön által választott AI-szolgáltatásnak megy el – offline modell esetén az Ön számítógépén marad. Ha az AI keres valamit az interneten, a keresett szavakat a DuckDuckGo vagy a Bing kereső kapja meg. Én eladóként nem férek hozzá az adataihoz; távsegítségnél is csak a kapcsolat idejére, amelyet Ön maga engedélyez, és bármikor megszakíthat.'],
     ['Hogyan zajlik a telepítés?', 'Saját maga: letölti a telepítőt, elindítja és beírja a nevét – ez néhány percig tart. Ha nálam rendel telepítést, a fizetés után egyeztetünk időpontot. A telepítés általában 2–3 óráig tart képernyőmegosztással, Szenc és Pozsony környékén személyesen is. Ön közben csak bejelentkezik a fiókjaiba – jelszavakat nem én írok be.'],
     ['Láthatom a Jarvist a megrendelés előtt?', 'Igen – töltse le, és próbálja ki 7 napig ingyen. Ha szeretné, írjon nekem, és megbeszélünk egy rövid videohívást is, amelyben élőben megmutatom a Jarvist, és válaszolok a kérdéseire.'],
     ['Működik Macen vagy telefonon is?', 'A Jarvis Windowson fut. Telefonon (iPhone-on és Androidon is) az Ön számítógépével létesített privát kapcsolaton keresztül éri el – a számítógépnek be kell lennie kapcsolva. Macre egyelőre nincs.'],

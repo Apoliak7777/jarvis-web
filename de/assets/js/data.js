@@ -40,7 +40,7 @@ window.JARVIS_DATA = {
     obchodApi: 'https://stiahnut.apoliak.sk/brana',
     verejnyKluc: '',           // Jarvis → Nastavenia → Generátor licencií → Cenník → Kopírovať verejný kľúč (PEM)
     adresaWebu: 'https://apoliak.com', // verejná adresa od 5. 12. 2026 (predtým jarvis.apoliak.sk – tú presmeruje VPS 301, r/ p/ m/ asistent.js a obchod.json tam ostávajú); zverejní nastroje/zverejni.mjs
-    podmienkyOd: '12. 12. 2026'
+    podmienkyOd: '13. 12. 2026'
   },
 
   plany: [
@@ -107,8 +107,8 @@ window.JARVIS_DATA = {
       popis: 'Jarvis auf iPhone und Android: Chat, Post, Aufgaben, Tagesüberblick, Freigabe per Ja/Nein und Benachrichtigungen. Die Verbindung läuft über ein privates verschlüsseltes Netzwerk zwischen Ihrem Handy und Ihrem Computer – aus dem Internet sieht sie niemand. Eine vom Handy aus gestellte Aufgabe läuft auf dem PC bis zum Ende, auch wenn Sie das Handy sperren.',
       poznamka: 'In den Tarifen Business und Pro ist die Einrichtung inklusive. Der Computer muss eingeschaltet sein.' },
     { id: 'offline-ai', kategoria: 'doplnky', nazov: 'Eigenes Offline-KI-Modell', cena: 149, ikona: 'chip', vCene: ['pro'],
-      kratko: 'KI, die nur auf Ihrem Computer läuft. Nichts geht ins Internet.',
-      popis: 'Ich installiere und optimiere ein Sprachmodell, das direkt auf Ihrer Grafikkarte läuft. Jarvis verwendet es für sensible Dinge (E-Mails, Verträge, Firmenzahlen) und als Reserve, wenn es kein Internet oder kein Abo gibt. Vor der Bestellung prüfe ich für Sie, ob Ihr Computer das schafft.',
+      kratko: 'KI, die nur auf Ihrem Computer läuft. Was Sie ihr schreiben, bleibt dort.',
+      popis: 'Ich installiere und optimiere ein Sprachmodell, das direkt auf Ihrer Grafikkarte läuft. Jarvis verwendet es für sensible Dinge (E-Mails, Verträge, Firmenzahlen) und als Reserve, wenn es kein Internet oder kein Abo gibt. Ins Internet gehen nur die Wörter, nach denen es im Web sucht. Vor der Bestellung prüfe ich für Sie, ob Ihr Computer das schafft.',
       poznamka: 'Empfohlen wird eine NVIDIA-Grafikkarte mit 12 GB Speicher oder 32 GB RAM. Im Tarif Pro inklusive.' },
     { id: 'obchodnik', kategoria: 'doplnky', nazov: 'Händler nach Maß', cena: 149, ikona: 'deal',
       kratko: 'Interessenten aus den Postfächern, Antworten in Ihrem Stil und Zahlungserinnerungen.',
@@ -160,7 +160,7 @@ window.JARVIS_DATA = {
     { id: 'modul-sukromie', modul: 'sukromie', kategoria: 'rozsirenia', nazov: 'Privater Modus', mesacne: 9, ikona: 'lock',
       zaklad: 'eine Sicherung aller Jarvis-Daten mit einem Klick in einen Ordner, auf USB oder ein NAS.',
       kratko: 'E-Mails und Kunden nur über die Offline-KI, Protokoll und Sicherungen auf das Firmenlaufwerk.',
-      popis: 'Für Firmen mit sensiblen Daten: E-Mails, Kunden und Verträge gehen nur an das KI-Modell auf Ihrem Computer, nie in die Cloud. Das Protokoll zeigt, wer was getan hat, und die Daten werden jeden Tag verschlüsselt auf ein Firmenlaufwerk oder NAS gesichert. Erfordert ein Offline-KI-Modell.' },
+      popis: 'Für Firmen mit sensiblen Daten: E-Mails, Kunden und Verträge gehen nur an das KI-Modell auf Ihrem Computer, nie in die Cloud. Wenn diese KI etwas im Internet suchen will, fragt sie zuerst und zeigt genau die Wörter, die hinausgehen würden. Das Protokoll zeigt, wer was getan hat, und die Daten werden jeden Tag verschlüsselt auf ein Firmenlaufwerk oder NAS gesichert. Erfordert ein Offline-KI-Modell.' },
     { id: 'modul-recenzie', modul: 'recenzie', kategoria: 'rozsirenia', nazov: 'Bewertungen und Reputation', mesacne: 5, ikona: 'star',
       zaklad: 'Link und QR-Code für eine Google-Bewertung, von Hand hinzugefügte Bewertungen, ein Antwortvorschlag dazu und die Bitte um eine Bewertung per E-Mail.',
       kratko: 'Überwachung von Google-Bewertungen und Antworten in Ihrem Stil, NFC-Karten für neue Bewertungen.',
@@ -399,7 +399,7 @@ window.JARVIS_DATA = {
     ['Was bekomme ich genau für die Installation?', 'Jarvis installiert und für Ihre Arbeit eingerichtet: verbundene KI-Konten, E-Mail, Kalender und WhatsApp, eingerichtete Firmen, Preise und Antwortstil, Import der Kontakte, 60 Minuten Einweisung und 14 Tage bevorzugte Hilfe. Die Installation ist optional und wird einmal bezahlt – 99 €. Herunterladen und installieren können Sie Jarvis auch selbst kostenlos.'],
     ['Warum zahlt man monatlich?', 'Der Monatstarif ist die Lizenz zur Nutzung von Jarvis und die Betreuung: laufende Updates und neue Funktionen, Fehlerbehebungen, eine Prüfung nach jeder neuen Version und Support gemäß Tarif. Bei Jahreszahlung bezahlen Sie 12 Monate zum Preis von 10.'],
     ['Was, wenn ich nicht mehr zahle?', 'Die Lizenz gilt bis zum letzten bezahlten Tag. Danach haben Sie 14 Tage Zeit zur Verlängerung, bevor Jarvis gesperrt wird. Ihre Daten bleiben auf Ihrem Computer, und Sie können sie jederzeit exportieren.'],
-    ['Wo sind meine Daten, und wer kann sie sehen?', 'Alles liegt auf Ihrem Computer. Passwörter verschlüsselt Windows, und die KI bekommt sie nie zu sehen. Text, den Sie schreiben, geht nur an den KI-Dienst, den Sie wählen – bei einem Offline-Modell verlässt er den Computer nicht. Ich als Verkäufer habe keinen Zugriff auf Ihre Daten; bei Fernhilfe habe ich ihn nur während der Verbindung, die Sie selbst erlauben und jederzeit beenden können.'],
+    ['Wo sind meine Daten, und wer kann sie sehen?', 'Alles liegt auf Ihrem Computer. Passwörter verschlüsselt Windows, und die KI bekommt sie nie zu sehen. Text, den Sie schreiben, geht nur an den KI-Dienst, den Sie wählen – bei einem Offline-Modell bleibt er auf Ihrem Computer. Wenn die KI etwas im Internet sucht, erhält die Suchmaschine DuckDuckGo oder Bing die Suchwörter. Ich als Verkäufer habe keinen Zugriff auf Ihre Daten; bei Fernhilfe habe ich ihn nur während der Verbindung, die Sie selbst erlauben und jederzeit beenden können.'],
     ['Wie läuft die Installation ab?', 'Selbst: Sie laden das Installationsprogramm herunter, starten es und geben Ihren Namen ein – das dauert ein paar Minuten. Wenn Sie die Installation bei mir bestellen, vereinbaren wir nach der Zahlung einen Termin. Die Installation dauert in der Regel 2–3 Stunden per Bildschirmfreigabe, in der Umgebung von Senec und Bratislava auch persönlich. Sie melden sich dabei nur bei Ihren Konten an – Passwörter gebe ich nicht ein.'],
     ['Kann ich Jarvis vor der Bestellung sehen?', 'Ja – laden Sie ihn herunter und testen Sie ihn 7 Tage kostenlos. Wenn Sie möchten, schreiben Sie mir und wir vereinbaren auch einen kurzen Videoanruf, in dem ich Ihnen Jarvis live zeige und Ihre Fragen beantworte.'],
     ['Funktioniert es auch auf dem Mac oder auf dem Handy?', 'Jarvis läuft unter Windows. Auf dem Handy (iPhone und Android) haben Sie ihn über eine private Verbindung zu Ihrem Computer – dieser muss eingeschaltet sein. Für den Mac gibt es ihn noch nicht.'],

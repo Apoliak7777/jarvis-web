@@ -40,7 +40,7 @@ window.JARVIS_DATA = {
     obchodApi: 'https://stiahnut.apoliak.sk/brana',
     verejnyKluc: '',           // Jarvis → Nastavenia → Generátor licencií → Cenník → Kopírovať verejný kľúč (PEM)
     adresaWebu: 'https://apoliak.com', // verejná adresa od 5. 12. 2026 (predtým jarvis.apoliak.sk – tú presmeruje VPS 301, r/ p/ m/ asistent.js a obchod.json tam ostávajú); zverejní nastroje/zverejni.mjs
-    podmienkyOd: '12. 12. 2026'
+    podmienkyOd: '13. 12. 2026'
   },
 
   plany: [
@@ -107,8 +107,8 @@ window.JARVIS_DATA = {
       popis: 'Jarvis v iPhone aj Androide: chat, pošta, úlohy, prehľad dňa, schvaľovanie áno/nie a upozornenia. Spojenie ide cez súkromnú šifrovanú sieť medzi vaším telefónom a počítačom – z internetu ho nikto nevidí. Úloha zadaná z mobilu beží na PC do konca, aj keď telefón zamknete.',
       poznamka: 'V plánoch Biznis a Pro je nastavenie v cene. Počítač musí byť zapnutý.' },
     { id: 'offline-ai', kategoria: 'doplnky', nazov: 'Vlastný offline AI model', cena: 149, ikona: 'chip', vCene: ['pro'],
-      kratko: 'AI, ktorá beží iba vo vašom počítači. Nič neodchádza na internet.',
-      popis: 'Nainštalujem a vyladím jazykový model, ktorý beží priamo na vašej grafickej karte. Jarvis ho použije na citlivé veci (pošta, zmluvy, čísla firmy) a ako zálohu, keď nie je internet alebo predplatné. Pred objednávkou vám overím, či to váš počítač zvládne.',
+      kratko: 'AI, ktorá beží iba vo vašom počítači. Čo jej napíšete, v ňom aj ostane.',
+      popis: 'Nainštalujem a vyladím jazykový model, ktorý beží priamo na vašej grafickej karte. Jarvis ho použije na citlivé veci (pošta, zmluvy, čísla firmy) a ako zálohu, keď nie je internet alebo predplatné. Na internet idú len slová, ktoré si na webe hľadá. Pred objednávkou vám overím, či to váš počítač zvládne.',
       poznamka: 'Odporúčaná grafika NVIDIA s 12 GB pamäte alebo 32 GB RAM. V pláne Pro v cene.' },
     { id: 'obchodnik', kategoria: 'doplnky', nazov: 'Obchodník na mieru', cena: 149, ikona: 'deal',
       kratko: 'Záujemcovia zo schránok, odpovede vo vašom štýle a pripomienky platieb.',
@@ -160,7 +160,7 @@ window.JARVIS_DATA = {
     { id: 'modul-sukromie', modul: 'sukromie', kategoria: 'rozsirenia', nazov: 'Súkromný režim', mesacne: 9, ikona: 'lock',
       zaklad: 'záloha všetkých dát Jarvisa jedným klikom do priečinka, na USB alebo NAS.',
       kratko: 'Pošta a klienti len cez offline AI, denník a zálohy na firemný disk.',
-      popis: 'Pre firmy s citlivými údajmi: pošta, klienti a zmluvy idú iba do AI modelu vo vašom počítači, nikdy do cloudu. Denník ukáže, kto čo robil, a dáta sa každý deň zálohujú zašifrované na firemný disk alebo NAS. Vyžaduje offline AI model.' },
+      popis: 'Pre firmy s citlivými údajmi: pošta, klienti a zmluvy idú iba do AI modelu vo vašom počítači, nikdy do cloudu. Keď si táto AI chce niečo vyhľadať na internete, najprv sa opýta a ukáže presné slová, ktoré by odišli. Denník ukáže, kto čo robil, a dáta sa každý deň zálohujú zašifrované na firemný disk alebo NAS. Vyžaduje offline AI model.' },
     { id: 'modul-recenzie', modul: 'recenzie', kategoria: 'rozsirenia', nazov: 'Recenzie a reputácia', mesacne: 5, ikona: 'star',
       zaklad: 'odkaz a QR kód na Google recenziu, recenzie pridané ručne, návrh odpovede na ne a prosba o recenziu e-mailom.',
       kratko: 'Stráženie Google recenzií a odpovede vo vašom štýle, NFC karty na nové recenzie.',
@@ -399,7 +399,7 @@ window.JARVIS_DATA = {
     ['Čo presne dostanem za inštaláciu?', 'Jarvisa nainštalovaného a nastaveného na vašu prácu: pripojené AI účty, poštu, kalendár a WhatsApp, nastavené firmy, ceny a štýl odpovedí, import kontaktov, 60 minút zaškolenia a 14 dní prednostnej pomoci. Inštalácia je na želanie a platí sa raz – 99 €. Stiahnuť a nainštalovať si Jarvisa viete aj sami zadarmo.'],
     ['Prečo sa platí mesačne?', 'Mesačný plán je licencia na používanie Jarvisa a starostlivosť oň: priebežné aktualizácie a nové funkcie, opravy, kontrola po každej novej verzii a podpora podľa plánu. Ročne zaplatíte 12 mesiacov za cenu 10.'],
     ['Čo keď prestanem platiť?', 'Licencia platí do posledného zaplateného dňa. Potom máte 14 dní na obnovenie, kým sa Jarvis uzamkne. Vaše dáta ostávajú vo vašom počítači a môžete si ich kedykoľvek vyexportovať.'],
-    ['Kde sú moje dáta a kto ich vidí?', 'Všetko je vo vašom počítači. Heslá šifruje Windows a AI ich nikdy nedostane. Text, ktorý napíšete, ide iba AI službe, ktorú zvolíte – pri offline modeli neodchádza nikam. Ja ako predajca k vašim dátam prístup nemám; pri vzdialenej pomoci len počas pripojenia, ktoré sami povolíte a kedykoľvek ukončíte.'],
+    ['Kde sú moje dáta a kto ich vidí?', 'Všetko je vo vašom počítači. Heslá šifruje Windows a AI ich nikdy nedostane. Text, ktorý napíšete, ide iba AI službe, ktorú zvolíte – pri offline modeli ostáva vo vašom počítači. Keď si AI niečo hľadá na internete, hľadané slová dostane vyhľadávač DuckDuckGo alebo Bing. Ja ako predajca k vašim dátam prístup nemám; pri vzdialenej pomoci len počas pripojenia, ktoré sami povolíte a kedykoľvek ukončíte.'],
     ['Ako prebieha inštalácia?', 'Sami: stiahnete inštalátor, spustíte ho a napíšete svoje meno – trvá to pár minút. Ak si objednáte inštaláciu u mňa, po zaplatení sa dohodneme na termíne. Inštalácia trvá zvyčajne 2 – 3 hodiny cez zdieľanie obrazovky, v okolí Senca a Bratislavy aj osobne. Vy pri tom len prihlásite svoje účty – heslá nezadávam ja.'],
     ['Môžem Jarvisa vidieť pred objednávkou?', 'Áno – stiahnite si ho a 7 dní ho skúšajte zadarmo. Ak chcete, napíšte mi a dohodneme aj krátky videohovor, na ktorom vám Jarvisa ukážem naživo a odpoviem na otázky.'],
     ['Funguje aj na Macu alebo v mobile?', 'Jarvis beží na Windows. V mobile (iPhone aj Android) ho máte cez súkromné spojenie s vaším počítačom – ten musí byť zapnutý. Na Mac zatiaľ nie je.'],

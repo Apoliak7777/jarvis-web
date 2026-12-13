@@ -40,7 +40,7 @@ window.JARVIS_DATA = {
     obchodApi: 'https://stiahnut.apoliak.sk/brana',
     verejnyKluc: '',           // Jarvis → Nastavenia → Generátor licencií → Cenník → Kopírovať verejný kľúč (PEM)
     adresaWebu: 'https://apoliak.com', // verejná adresa od 5. 12. 2026 (predtým jarvis.apoliak.sk – tú presmeruje VPS 301, r/ p/ m/ asistent.js a obchod.json tam ostávajú); zverejní nastroje/zverejni.mjs
-    podmienkyOd: '12. 12. 2026'
+    podmienkyOd: '13. 12. 2026'
   },
 
   plany: [
@@ -107,8 +107,8 @@ window.JARVIS_DATA = {
       popis: 'Jarvis su iPhone e Android: chat, posta, attività, riepilogo della giornata, approvazione sì/no e notifiche. La connessione passa attraverso una rete privata e cifrata tra il Suo telefono e il computer: da Internet nessuno la vede. Un compito assegnato dal telefono viene portato a termine sul PC anche se blocca il telefono.',
       poznamka: 'Nei piani Business e Pro la configurazione è inclusa nel prezzo. Il computer deve essere acceso.' },
     { id: 'offline-ai', kategoria: 'doplnky', nazov: 'Modello IA offline personale', cena: 149, ikona: 'chip', vCene: ['pro'],
-      kratko: 'Un’IA che funziona soltanto sul Suo computer. Nulla viene inviato su Internet.',
-      popis: 'Installo e ottimizzo un modello linguistico che gira direttamente sulla Sua scheda grafica. Jarvis lo usa per le questioni sensibili (posta, contratti, numeri dell’azienda) e come riserva quando non c’è Internet o l’abbonamento. Prima dell’ordine verifico che il Suo computer sia in grado di gestirlo.',
+      kratko: 'Un’IA che funziona soltanto sul Suo computer. Quello che le scrive resta lì.',
+      popis: 'Installo e ottimizzo un modello linguistico che gira direttamente sulla Sua scheda grafica. Jarvis lo usa per le questioni sensibili (posta, contratti, numeri dell’azienda) e come riserva quando non c’è Internet o l’abbonamento. Su Internet vanno solo le parole che cerca sul web. Prima dell’ordine verifico che il Suo computer sia in grado di gestirlo.',
       poznamka: 'Consigliata una scheda grafica NVIDIA con 12 GB di memoria oppure 32 GB di RAM. Incluso nel piano Pro.' },
     { id: 'obchodnik', kategoria: 'doplnky', nazov: 'Commerciante su misura', cena: 149, ikona: 'deal',
       kratko: 'Potenziali clienti dalle caselle di posta, risposte nel Suo stile e promemoria dei pagamenti.',
@@ -160,7 +160,7 @@ window.JARVIS_DATA = {
     { id: 'modul-sukromie', modul: 'sukromie', kategoria: 'rozsirenia', nazov: 'Modalità privata', mesacne: 9, ikona: 'lock',
       zaklad: 'un backup di tutti i dati di Jarvis con un clic in una cartella, su USB o NAS.',
       kratko: 'Posta e clienti solo tramite IA offline, diario e backup su disco aziendale.',
-      popis: 'Per le aziende con dati sensibili: posta, clienti e contratti vanno soltanto al modello IA sul Suo computer, mai al cloud. Il diario mostra chi ha fatto che cosa e i dati vengono salvati ogni giorno in un backup cifrato su un disco aziendale o su un NAS. Richiede un modello IA offline.' },
+      popis: 'Per le aziende con dati sensibili: posta, clienti e contratti vanno soltanto al modello IA sul Suo computer, mai al cloud. Quando questa IA vuole cercare qualcosa su Internet, prima chiede e mostra le parole esatte che uscirebbero. Il diario mostra chi ha fatto che cosa e i dati vengono salvati ogni giorno in un backup cifrato su un disco aziendale o su un NAS. Richiede un modello IA offline.' },
     { id: 'modul-recenzie', modul: 'recenzie', kategoria: 'rozsirenia', nazov: 'Recensioni e reputazione', mesacne: 5, ikona: 'star',
       zaklad: 'link e codice QR per una recensione su Google, recensioni aggiunte a mano, una proposta di risposta e la richiesta di recensione via e-mail.',
       kratko: 'Monitoraggio delle recensioni Google e risposte nel Suo stile, schede NFC per raccogliere nuove recensioni.',
@@ -399,7 +399,7 @@ window.JARVIS_DATA = {
     ['Che cosa ricevo esattamente con l’installazione?', 'Jarvis installato e configurato per il Suo lavoro: account AI collegati, posta, calendario e WhatsApp, aziende, prezzi e stile delle risposte impostati, importazione dei contatti, 60 minuti di formazione e 14 giorni di assistenza prioritaria. L’installazione è su richiesta e si paga una volta sola – 99 €. Può anche scaricare e installare Jarvis da solo gratuitamente.'],
     ['Perché si paga ogni mese?', 'Il piano mensile è la licenza d’uso di Jarvis più la sua manutenzione: aggiornamenti continui e nuove funzioni, correzioni, un controllo dopo ogni nuova versione e assistenza in base al piano. Con il pagamento annuale paga 12 mesi al prezzo di 10.'],
     ['Cosa succede se smetto di pagare?', 'La licenza è valida fino all’ultimo giorno pagato. Poi ha 14 giorni di tempo per rinnovarla, prima che Jarvis si blocchi. I Suoi dati restano sul Suo computer e può esportarli in qualsiasi momento.'],
-    ['Dove sono i miei dati e chi li vede?', 'Tutto si trova sul Suo computer. Le password sono cifrate da Windows e l’IA non le riceve mai. Il testo che scrive va soltanto al servizio di IA che sceglie Lei; con un modello offline non lascia mai il computer. Io, in quanto venditore, non ho accesso ai Suoi dati; in caso di assistenza da remoto vi accedo soltanto durante la connessione che solo Lei autorizza e che può interrompere in qualsiasi momento.'],
+    ['Dove sono i miei dati e chi li vede?', 'Tutto si trova sul Suo computer. Le password sono cifrate da Windows e l’IA non le riceve mai. Il testo che scrive va soltanto al servizio di IA che sceglie Lei; con un modello offline resta sul Suo computer. Quando l’IA cerca qualcosa su Internet, le parole cercate le riceve il motore di ricerca DuckDuckGo o Bing. Io, in quanto venditore, non ho accesso ai Suoi dati; in caso di assistenza da remoto vi accedo soltanto durante la connessione che solo Lei autorizza e che può interrompere in qualsiasi momento.'],
     ['Come si svolge l’installazione?', 'Da solo: scarica il programma di installazione, lo avvia e scrive il Suo nome – bastano pochi minuti. Se ordina da me l’installazione, dopo il pagamento concordiamo la data. L’installazione dura di solito 2–3 ore tramite condivisione dello schermo, nei dintorni di Senec e Bratislava anche di persona. Lei deve solo accedere ai Suoi account – le password non le inserisco io.'],
     ['Posso vedere Jarvis prima di ordinare?', 'Sì – lo scarichi e lo provi gratis per 7 giorni. Se vuole, mi scriva e fissiamo anche una breve videochiamata in cui Le mostro Jarvis dal vivo e rispondo alle Sue domande.'],
     ['Funziona anche su Mac o su telefono?', 'Jarvis funziona su Windows. Sul telefono (iPhone e Android) lo ha tramite una connessione privata con il Suo computer, che deve essere acceso. Per Mac per ora non è disponibile.'],
