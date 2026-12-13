@@ -220,7 +220,7 @@ window.JARVIS_DATA = {
     { id: 'modul-siete', modul: 'siete', kategoria: 'rozsirenia', nazov: 'Sociálne siete', mesacne: 15, ikona: 'chart',
       zaklad: 'Strih videa podľa textu – zmazaná veta zmizne z videa, preč „ehm“ a ticho, titulky slovo po slove vo farbách firmy a formát pre každú sieť',
       kratko: 'Facebook, Instagram, LinkedIn a YouTube každej firmy zvlášť – schválené príspevky Jarvis zverejní sám v ich čas',
-      popis: 'Z dlhého videa krátke klipy s titulkami a príspevky, ktoré Jarvis sám zverejní na Facebooku, Instagrame, LinkedIne a YouTube každej firme zvlášť – plán a texty navrhne offline model alebo pripojená AI služba.',
+      popis: 'Z dlhého videa krátke klipy s titulkami a príspevky, ktoré Jarvis sám zverejní na Facebooku, Instagrame, LinkedIne a YouTube každej firme zvlášť – plán a texty navrhne offline model alebo pripojená AI služba. V Štatistikách uvidíte pri zverejnených príspevkoch reakcie, označenia Páči sa mi, komentáre, zdieľania a zhliadnutia priamo z Facebooku, Instagramu a YouTube – každú sieť zvlášť, tak ako ich sieť dáva; LinkedIn ich bez svojho schválenia nedáva.',
       poznamka: 'Na pripojenie sietí potrebujete vlastné bezplatné aplikácie vývojára Meta a LinkedIn (tá vyžaduje firemnú stránku na LinkedIne) a Google nastavený v Jarvisovi – návod je v Jarvisovi. Facebook: stránka, ktorú spravujete; Instagram: profesionálny účet prepojený so stránkou; LinkedIn: zatiaľ len osobný profil, prihlásenie platí 60 dní; TikTok zatiaľ nie. Príspevok vyjde, keď Jarvis v jeho čas beží.' },
 
     { id: 'appka', kategoria: 'sluzby', nazov: 'Appka na mieru v Jarvisovi', cena: 490, ikona: 'app',
